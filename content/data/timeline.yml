@@ -20,9 +20,9 @@
 - date: "2019"
   phase: foundations
   kind: teaching
-  title: "Teaching elementary mathematics"
-  place: "Community Elementary School, Nkpamute-Ulo, Enugu State"
-  summary: "Taught elementary mathematics from 2019 to 2022, an experience that continues to shape how I explain ideas to beginners."
+  title: "Teaching primary mathematics"
+  place: "Community Primary School, Nkpamute-Ulo, Enugu State"
+  summary: "Taught primary mathematics from 2019 to 2022, an experience that continues to shape how I explain ideas to beginners."
 
 - date: "2021"
   phase: foundations
@@ -42,10 +42,10 @@
 
 - date: "2023-08"
   phase: doctoral
-  kind: transition
-  title: "Transition to Morgan State University"
+  kind: transferred
+  title: "Transferred to Morgan State University"
   place: "Baltimore, Maryland"
-  summary: "Joined the Ph.D. program in the Department of Industrial and Computational Mathematics under the supervision of Prof. Olaniyi S. Iyiola, with a full-tuition-and-stipend scholarship. Began teaching as an instructor."
+  summary: "Transferred to the Ph.D. program in the Department of Industrial and Computational Mathematics under the supervision of Prof. Olaniyi S. Iyiola, with a full-tuition-and-stipend scholarship. Began teaching as an instructor."
 
 - date: "2023-10"
   phase: doctoral
