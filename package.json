@@ -1,0 +1,28 @@
+{
+  "name": "amara-eze-website",
+  "version": "1.0.0",
+  "description": "Academic website of Amara Rebecca Eze (static, GitHub Pages)",
+  "scripts": {
+    "dev": "node scripts/serve.mjs --dev",
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "build:preview": "node scripts/build.mjs --dev",
+    "pdf": "node scripts/pdf.mjs",
+    "build:offline": "node scripts/build.mjs && node scripts/offline.mjs"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.1",
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "chart.js": "4.6.3",
+    "js-yaml": "5.6.0",
+    "katex": "0.19.1",
+    "leaflet": "1.9.4",
+    "marked": "18.4.1"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
