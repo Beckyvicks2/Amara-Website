@@ -1,0 +1,54 @@
+# =====================================================================
+#  TEACHING
+#  role: instructor-of-record | teaching-assistant | tutor | classroom-teacher
+#  Never add student names, grades, or evaluations you are not
+#  authorized to share.
+# =====================================================================
+
+positions:
+  - role: instructor-of-record
+    title: "Instructor of Record"
+    institution: "Morgan State University, Department of Industrial and Computational Mathematics"
+    period: "Fall 2023 – present"
+    duties: "Full responsibility for teaching, assessment, grading, and office hours."
+    courses:
+      - { code: "MATH 241", name: "Calculus I", terms: ["Fall 2025", "Fall 2026"] }
+      - { code: "MATH 114", name: "Precalculus II (Introduction to Mathematical Analysis II)", terms: ["Fall 2024", "Spring 2025", "Fall 2025", "Spring 2026", "Fall 2026"] }
+      - { code: "MATH 113", name: "Precalculus I (Introduction to Mathematical Analysis I)", terms: ["Fall 2023", "Spring 2024", "Fall 2024", "Spring 2025"] }
+      - { code: "MATH 106", name: "Fundamentals of Mathematics", terms: ["Fall 2023"] }
+
+  - role: teaching-assistant
+    title: "Graduate Teaching Assistant"
+    institution: "Thrive Scholars, Amherst College"
+    period: "Summer 2023"
+    duties: "Led recitations, graded coursework, and held office hours."
+    courses:
+      - { code: "MATH 180", name: "College Algebra", terms: ["Summer 2023"] }
+
+  - role: tutor
+    title: "Mathematics Tutor"
+    institution: "Morgan State University"
+    period: "Spring 2024, Spring 2026"
+    duties: "One-on-one and small-group tutoring across the lower-division sequence."
+    courses:
+      - { code: "MATH 106", name: "Fundamentals of Mathematics" }
+      - { code: "MATH 113", name: "Precalculus I" }
+      - { code: "MATH 114", name: "Precalculus II" }
+      - { code: "MATH 241", name: "Calculus I" }
+      - { code: "MATH 242", name: "Calculus II" }
+
+  - role: classroom-teacher
+    title: "Elementary Mathematics Instructor"
+    institution: "Community Elementary School, Nkpamute-Ulo, Enugu State, Nigeria"
+    period: "2019 – 2022"
+    duties: "Classroom mathematics instruction for elementary pupils."
+
+training:
+  - { title: "The Discussion Project", provider: "Wisconsin Center for Education Products & Services (WCEPS), at Morgan State University", date: "January 2024 and January 2025", description: "Professional development in facilitating inclusive, productive classroom discussion. Certificate for 20 hours of professional development, January 25, 2024." }
+  - { title: "Co-facilitator, “Let’s Talk About It: Using Discussion to Facilitate Learning” workshop", provider: "Teaching assistant training, Morgan State University, with TA coordinator Dr. Dia Sekayi", date: "August 2024", description: "Helped lead a workshop for teaching assistants on using discussion to support learning." }
+  - { title: "Teachers Registration Council of Nigeria (TRCN) Certificate", provider: "TRCN", date: "2015" }
+
+# Teaching materials you want to share. Put files in static/files/teaching/
+# type: notes | worksheet | practice | video | demo
+resources: []
+#  - { title: "Limits worksheet", course: "MATH 241", type: worksheet, file: "files/teaching/limits-worksheet.pdf", description: "..." }

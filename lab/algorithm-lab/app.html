@@ -1,0 +1,23 @@
+<div class="app-shell">
+  <div>
+    <div class="chart-box" style="margin-top:0;height:420px"><canvas id="al-chart" role="img" aria-label="Residual versus iteration on a logarithmic scale for each algorithm. A summary table follows."></canvas></div>
+    <div class="table-wrap"><table id="al-table"><caption class="visually-hidden">Comparison summary</caption><thead><tr><th scope="col">Algorithm</th><th scope="col">Iterations to tolerance</th><th scope="col">Final residual</th><th scope="col">Projections</th><th scope="col">Time (ms)</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <form class="app-panel" id="al-form" onsubmit="return false" aria-label="Algorithm comparison controls">
+    <h2>Problem</h2>
+    <div class="ctl"><div class="ctl-row"><span>Dimension n</span><output id="al-n-o">100</output></div><input type="range" id="al-n" min="2" max="400" step="1" value="100" aria-label="Dimension"></div>
+    <div class="ctl"><div class="ctl-row"><span>Rotation (skew part)</span><output id="al-k-o">1.0</output></div><input type="range" id="al-k" min="0" max="3" step="0.1" value="1" aria-label="Strength of the skew-symmetric part"></div>
+    <div class="ctl"><div class="ctl-row"><span>Monotone part strength</span><output id="al-s-o">0.05</output></div><input type="range" id="al-s" min="0" max="1" step="0.01" value="0.05" aria-label="Strength of the positive semidefinite part"></div>
+    <label class="ctl"><span>Feasible set C</span><select id="al-set"><option value="box">Box [−1, 1]ⁿ</option><option value="ball">Unit ball</option><option value="simplex">Probability simplex</option></select></label>
+    <div class="ctl"><div class="ctl-row"><span>Max iterations</span><output id="al-it-o">3000</output></div><input type="range" id="al-it" min="100" max="6000" step="100" value="3000" aria-label="Maximum iterations"></div>
+    <div class="ctl"><div class="ctl-row"><span>Inertia θ (inertial method)</span><output id="al-th-o">0.10</output></div><input type="range" id="al-th" min="0" max="0.6" step="0.01" value="0.1" aria-label="Inertia parameter"></div>
+    <fieldset><legend>Algorithms</legend>
+      <label class="check"><input type="checkbox" name="alg" value="pg" checked><span class="swatch" data-sw="0"></span>Projected gradient</label>
+      <label class="check"><input type="checkbox" name="alg" value="eg" checked><span class="swatch" data-sw="1"></span>Extragradient (Korpelevich)</label>
+      <label class="check"><input type="checkbox" name="alg" value="fbf" checked><span class="swatch" data-sw="2"></span>Tseng forward-backward-forward</label>
+      <label class="check"><input type="checkbox" name="alg" value="itseng" checked><span class="swatch" data-sw="3"></span>Inertial self-adaptive Tseng</label>
+    </fieldset>
+    <div class="app-buttons"><button type="button" class="btn btn-primary btn-sm" id="al-run">Run comparison</button><button type="button" class="btn btn-ghost btn-sm" id="al-new">New random problem</button></div>
+    <p class="app-hint">Tolerance: residual ‖x − P<sub>C</sub>(x − F(x))‖ &lt; 10⁻⁶.</p>
+  </form>
+</div>

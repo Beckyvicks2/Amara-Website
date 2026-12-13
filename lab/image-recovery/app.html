@@ -1,0 +1,25 @@
+<div class="app-shell">
+  <div>
+    <div class="app-stage">
+      <div class="img-row">
+        <figure><canvas id="ir-orig" width="192" height="192" role="img" aria-label="Original image"></canvas><figcaption>Original</figcaption></figure>
+        <figure><canvas id="ir-obs" width="192" height="192" role="img" aria-label="Blurred and noisy observation"></canvas><figcaption>Blurred + noisy <span id="ir-psnr-obs"></span></figcaption></figure>
+        <figure><canvas id="ir-rec" width="192" height="192" role="img" aria-label="Restored image"></canvas><figcaption><span id="ir-rec-name">Restored</span> <span id="ir-psnr-rec"></span></figcaption></figure>
+      </div>
+    </div>
+    <div class="chart-box"><canvas id="ir-chart" role="img" aria-label="Image quality (PSNR in decibels) versus iteration for both methods"></canvas></div>
+  </div>
+  <form class="app-panel" id="ir-form" onsubmit="return false" aria-label="Image recovery controls">
+    <h2>Controls</h2>
+    <label class="ctl"><span>Test image</span><select id="ir-img"><option value="shapes">Geometric test pattern</option><option value="text">Text and fine lines</option><option value="upload">Upload your own…</option></select></label>
+    <input type="file" id="ir-file" accept="image/*" hidden>
+    <div class="ctl"><div class="ctl-row"><span>Blur width σ</span><output id="ir-blur-o">2.0</output></div><input type="range" id="ir-blur" min="0.6" max="4" step="0.1" value="2" aria-label="Blur width"></div>
+    <div class="ctl"><div class="ctl-row"><span>Noise level</span><output id="ir-noise-o">0.010</output></div><input type="range" id="ir-noise" min="0" max="0.05" step="0.002" value="0.01" aria-label="Noise standard deviation"></div>
+    <div class="ctl"><div class="ctl-row"><span>Regularization λ</span><output id="ir-reg-o">0.0010</output></div><input type="range" id="ir-reg" min="-5" max="-1.5" step="0.1" value="-3" aria-label="Regularization weight (log scale)"></div>
+    <div class="ctl"><div class="ctl-row"><span>Iterations</span><output id="ir-it-o">150</output></div><input type="range" id="ir-it" min="20" max="400" step="10" value="150" aria-label="Number of iterations"></div>
+    <label class="ctl"><span>Show restoration from</span><select id="ir-show"><option value="1">Inertial self-adaptive</option><option value="0">Forward-backward (no inertia)</option></select></label>
+    <div class="app-buttons"><button type="button" class="btn btn-primary btn-sm" id="ir-run">Restore</button><button type="button" class="btn btn-ghost btn-sm" id="ir-stop">Stop</button></div>
+    <div class="app-readout" id="ir-out" aria-live="polite"></div>
+    <p class="app-hint">Uploaded images are processed only in your browser and are never sent anywhere.</p>
+  </form>
+</div>

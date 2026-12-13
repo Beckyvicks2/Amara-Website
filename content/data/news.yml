@@ -1,0 +1,15 @@
+# =====================================================================
+#  NEWS & UPDATES  (the 4 most recent appear on the homepage)
+#  kind: publication | award | talk | milestone | service | grant | launch
+#  link is optional (a page on this site like "publications/" or a URL)
+# =====================================================================
+- { date: "2026-12-11", kind: launch, title: "New website and Math Lab launched", text: "This site now hosts interactive demonstrations of the algorithms behind my research.", link: "lab/" }
+- { date: "2026-04", kind: publication, title: "Paper published in the Journal of Computational and Applied Mathematics", text: "An enhanced Mann-type algorithm for split equality monotone variational inclusions and fixed point problems, with applications in image recovery.", link: "publications/eze-2026-enhanced-mann-type-image-recovery/" }
+- { date: "2026-11", kind: talk, title: "Presented at SIAM MDS26 in Salt Lake City", text: "A self-adaptive inertial Mann-type algorithm for nonlinear optimization with applications to image reconstruction.", link: "talks/" }
+- { date: "2026-10", kind: talk, title: "Presented at the SNAS Conference", text: "Improving kidney disease prediction using machine learning and inertial equilibrium algorithms.", link: "talks/" }
+- { date: "2026-08-22", kind: publication, title: "Paper published in Axioms", text: "Split pseudomonotone equilibrium problems with multiple output sets, with applications in machine learning for medical diagnosis.", link: "publications/iyiola-2026-split-pseudomonotone-equilibrium/" }
+- { date: "2026-07", kind: award, title: "Best Poster Presentation (Third Place), NSEA 2026", text: "For work on optimization-enhanced machine learning for respiratory health risk prediction in Baltimore.", link: "awards/" }
+- { date: "2026-06", kind: award, title: "Best Presentation Style Poster, CAARMS 2026", text: "Angela E. Grant, PhD Poster Award at Princeton University.", link: "awards/" }
+- { date: "2026", kind: service, title: "Joined four Springer Nature journals as a peer reviewer", text: "Operations Research Forum, Positivity, Numerical Algorithms, and Journal of Inequalities and Applications.", link: "service/" }
+- { date: "2026-03-03", kind: milestone, title: "Passed the oral qualifying examination", text: "Advanced to Ph.D. candidacy at Morgan State University.", link: "journey/" }
+- { date: "2025-09-29", kind: publication, title: "Paper published in Results in Mathematics", text: "A single projection scheme for bilevel variational inequality problems.", link: "publications/alakoya-2025-single-projection-bilevel-vi/" }

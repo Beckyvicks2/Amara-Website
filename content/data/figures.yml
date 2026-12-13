@@ -1,0 +1,23 @@
+# =====================================================================
+#  RESEARCH IN PICTURES  (strip of images near the top of the home page)
+#  image: file in static/  ·  link: page it opens  ·  credit: optional
+#  Up to 4 look best. Use only images you made or may reuse (for a
+#  published figure, check the article's licence, e.g. CC BY 4.0).
+#  Remove all entries to hide the strip.
+# =====================================================================
+- image: "img/figures/image-recovery.jpg"
+  title: "Image recovery: blurred → restored"
+  caption: "Forward–backward splitting with a wavelet prior, live in the Math Lab"
+  link: "lab/image-recovery/"
+- image: "img/figures/algorithm-lab.jpg"
+  title: "Inertial vs. classical iterations"
+  caption: "Error decay of extragradient, Tseng and inertial self-adaptive methods"
+  link: "lab/algorithm-lab/"
+- image: "img/figures/projection.jpg"
+  title: "Projections onto convex sets"
+  caption: "Alternating projections and Dykstra's algorithm, step by step"
+  link: "lab/projection-explorer/"
+- image: "img/figures/landscape.jpg"
+  title: "Optimization landscapes"
+  caption: "Gradient and inertial paths across a nonconvex surface"
+  link: "lab/optimization-visualizer/"

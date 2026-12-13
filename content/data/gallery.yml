@@ -1,0 +1,216 @@
+# =====================================================================
+#  ACADEMIC GALLERY
+#  1. Put photos in static/img/gallery/<album-id>/  (JPG or WebP).
+#     Resize large phone photos to about 1600 px wide first, and make a
+#     small ~600 px copy for the grid (optional, set it as  thumb:).
+#     See README › "Upload photographs" for a free tool that does this.
+#  2. List them below with a caption, date, location, and alt text.
+#  Only add photos you are authorized to publish (and with consent of
+#  identifiable people, especially students).
+#  Albums are shown newest first (by date).
+#  Optional: talk: <talk id>  adds an "About this talk" link (and a
+#  "Photos" button on that talk); link: + link_label: point to any page.
+#  SIAM MDS26, CAARMS 2026 and the first MATHFest photo come from
+#  Prof. Iyiola's website, with your OK (December 2026). The rest are
+#  your own photos (some cropped from your LinkedIn posts).
+# =====================================================================
+albums:
+  - id: siam-mds26
+    title: "SIAM Conference on Mathematics of Data Science (MDS26)"
+    date: "2026-11"
+    location: "Salt Lake City, Utah"
+    talk: mds26
+    photos:
+      - { src: "img/gallery/siam-mds26/talk.jpg", thumb: "img/gallery/siam-mds26/talk-sm.jpg", alt: "Amara Eze standing beside the projected title slide of her talk", caption: "Before my talk on a self-adaptive inertial Mann-type algorithm for image reconstruction", date: "2026-11-19" }
+      - { src: "img/gallery/siam-mds26/title.jpg", thumb: "img/gallery/siam-mds26/title-sm.jpg", alt: "Amara Eze and Professor Iyiola on either side of the projected title slide", caption: "With my advisor, Prof. Olaniyi S. Iyiola, at the title slide", date: "2026-11-19" }
+      - { src: "img/gallery/siam-mds26/entrance.jpg", thumb: "img/gallery/siam-mds26/entrance-sm.jpg", alt: "Amara Eze and Professor Iyiola at the SIAM 2026 conference entrance", caption: "At the entrance to SIAM MDS26 with Prof. Iyiola", date: "2026-11" }
+  - id: caarms-2026
+    title: "CAARMS 2026, Princeton University"
+    date: "2026-06"
+    location: "Princeton, New Jersey"
+    talk: caarms-2026
+    photos:
+      - { src: "img/gallery/caarms-2026/poster.jpg", thumb: "img/gallery/caarms-2026/poster-sm.jpg", alt: "Amara Eze beside her poster on breast cancer prediction", caption: "My poster, Bridging Equilibrium Theory and Machine Learning, which received the Angela E. Grant, PhD Poster Award for Best Presentation Style", date: "2026-06" }
+      - { src: "img/gallery/caarms-2026/award-screen.jpg", alt: "Amara Eze on stage as a slide announces the Angela E. Grant, PhD Poster Award for Best Presentation Style", caption: "Receiving the Angela E. Grant, PhD Poster Award for Best Presentation Style", date: "2026-06" }
+      - { src: "img/gallery/caarms-2026/poster-with-advisor.jpg", alt: "Amara Eze and Professor Iyiola on either side of her breast cancer prediction poster", caption: "Presenting the poster with Prof. Iyiola", date: "2026-06" }
+      - { src: "img/gallery/caarms-2026/poster-advisor.jpg", thumb: "img/gallery/caarms-2026/poster-advisor-sm.jpg", alt: "Amara Eze and Professor Iyiola beside the poster", caption: "With Prof. Iyiola at the poster session", date: "2026-06" }
+  - id: mathfest-2024
+    title: "NAM Undergraduate MATHFest 2024"
+    date: "2024-09"
+    location: "Houston, Texas"
+    talk: mathfest-2024
+    photos:
+      - { src: "img/gallery/mathfest-2024/mathfest24-title.jpg", alt: "Amara Eze and Odirachukwunma Ugwu beside the projected title slide of their talk", caption: "With co-presenter Odirachukwunma Ugwu before our talk, A Novel Approach for Solving Image Reconstruction Problem", date: "2024-09-14" }
+      - { src: "img/gallery/mathfest-2024/mathfest24-awards.jpg", alt: "Amara Eze with Prof. Iyiola and fellow presenters holding award certificates", caption: "Celebrating our oral presentation awards with Prof. Iyiola", date: "2024-09" }
+      - { src: "img/gallery/mathfest-2024/nam.jpg", thumb: "img/gallery/mathfest-2024/nam-sm.jpg", alt: "Professor Iyiola and Amara Eze beside the National Association of Mathematicians banner", caption: "With Prof. Iyiola at the National Association of Mathematicians banner", date: "2024-09" }
+
+  - id: caarms-2024
+    title: "CAARMS 2024, Tufts University"
+    date: "2024-06"
+    location: "Medford, Massachusetts"
+    talk: caarms-2024
+    photos:
+      - { src: "img/gallery/caarms-2024/caarms24-award.jpg", alt: "Amara Eze on stage beneath a slide announcing the Angela E. Grant, PhD Poster Award for Best Mathematical Model", caption: "Receiving the Angela E. Grant, PhD Poster Award for Best Mathematical Model", date: "2024-06" }
+
+  - id: siam-la24
+    title: "SIAM Conference on Applied Linear Algebra (LA24)"
+    date: "2024-05"
+    location: "Paris, France"
+    talk: la24
+    photos:
+      - { src: "img/gallery/siam-la24/la24-talk.jpg", alt: "Amara Eze smiling beside the title slide of her talk at SIAM LA24 in Paris", caption: "Presenting A New Self-Adaptive Inertial Algorithm for Solving Variational Inclusion Problems with Applications", date: "2024-05-15" }
+
+  - id: outreach-2024
+    title: "Judging science fairs and olympiads"
+    date: "2024-04"
+    location: "Baltimore, Maryland"
+    link: "service/"
+    link_label: "Service & leadership"
+    photos:
+      - { src: "img/gallery/outreach-2024/olympiad-jhu-selfie.jpg", alt: "Amara Eze and a fellow volunteer taking a selfie at the Johns Hopkins University entrance in Science Olympiad shirts", caption: "Volunteering as a judge at the Maryland Science Olympiad tournament at Johns Hopkins University, which brought together more than 700 students", date: "2024-04" }
+      - { src: "img/gallery/outreach-2024/smerf-judges.jpg", alt: "Amara Eze with three fellow judges in front of the Science-Mathematics-Engineering Research Fair banner", caption: "With fellow judges at the Science-Mathematics-Engineering Research Fair, Morgan State University", date: "2024-03-16" }
+      - { src: "img/gallery/outreach-2024/olympiad-team.jpg", alt: "Amara Eze with four fellow judges in Science Olympiad shirts", caption: "My judging team at a Maryland Science Olympiad event", date: "2024-03" }
+
+  - id: siam-pp24
+    title: "SIAM Conference on Parallel Processing for Scientific Computing (PP24)"
+    date: "2024-03"
+    location: "Baltimore, Maryland"
+    talk: pp24
+    photos:
+      - { src: "img/gallery/siam-pp24/pp24-talk.jpg", alt: "Amara Eze pointing to the title slide of her talk at SIAM PP24", caption: "Presenting A Mann-Type Iterative Scheme for Solving Variational Inclusion Problems with Applications", date: "2024-03-05" }
+
+  - id: teaching-development
+    title: "Teaching development"
+    date: "2024-08"
+    location: "Morgan State University"
+    link: "teaching/"
+    link_label: "Teaching"
+    photos:
+      - { src: "img/gallery/teaching-development/ta-workshop-group.jpg", alt: "Group photo of the facilitators and participants of a teaching assistant workshop", caption: "Co-facilitating the “Let’s Talk About It: Using Discussion to Facilitate Learning” workshop for teaching assistants, with TA coordinator Dr. Dia Sekayi and colleagues", date: "2024-08" }
+      - { src: "img/gallery/teaching-development/discussion-certificate.jpg", alt: "Certificate from The Discussion Project at WCEPS awarded to Amara Eze for 20 hours of professional development", caption: "The Discussion Project certificate (20 hours of professional development)", date: "2024-01-25" }
+
+  - id: awm-2023
+    title: "AWM Research Symposium 2023, Clark Atlanta University"
+    date: "2023-10"
+    location: "Atlanta, Georgia"
+    talk: awm-symposium-2023
+    photos:
+      - { src: "img/gallery/awm-2023/awm-poster.jpg", alt: "Amara Eze standing beside her research poster", caption: "My poster, Efficient Iterative Scheme for Solving Variational Inclusion Problems with Applications. I attended with an NSF travel grant through AWM.", date: "2023-10" }
+
+  - id: icm-satellite-2026
+    title: "ICM@ICM 2026, Morgan State University"
+    date: "2026-06"
+    location: "Baltimore, Maryland"
+    talk: icm-satellite-2026
+    photos:
+      - { src: "img/gallery/icm-satellite-2026/icm26-talk.jpg", alt: "Amara Eze beside the title slide of her talk at the ICM@ICM 2026 satellite conference", caption: "Presenting Self-Adaptive Inertial Algorithms for Equilibrium Problems with Applications to Heart Disease Classification", date: "2026-06-02" }
+
+  - id: sirw-2026
+    title: "Three Minute Thesis, Spring into Research Week 2026"
+    date: "2026-04"
+    location: "Morgan State University"
+    talk: sirw-2026-3mt
+    photos:
+      - { src: "img/gallery/sirw-2026/three-minute-thesis.jpg", alt: "Amara Eze and a colleague on either side of a screen showing her Three Minute Thesis title slide", caption: "My Three Minute Thesis: Accelerating Kidney Disease Prediction Through Self-Adaptive Inertial Methods for Split Equilibrium Problems", date: "2026-04" }
+
+  - id: dissertation
+    title: "Qualifying exam: dissertation research"
+    date: "2026-03-03"
+    location: "Morgan State University"
+    link: "research/dissertation/"
+    link_label: "About my dissertation"
+    photos:
+      - { src: "img/gallery/dissertation/dissertation-talk.jpg", alt: "Amara Eze and Professor Iyiola in front of the title slide Nonlocal Dynamical Systems-Informed Algorithms for Nonlinear Optimization with Applications", caption: "With my advisor, Prof. Olaniyi S. Iyiola, after my qualifying exam presentation, Nonlocal Dynamical Systems-Informed Algorithms for Nonlinear Optimization with Applications", date: "2026-03-03" }
+
+  - id: jmm-2026
+    title: "Joint Mathematics Meetings (JMM 2026)"
+    date: "2026-01"
+    location: "Washington, DC"
+    talk: jmm-2026
+    photos:
+      - { src: "img/gallery/jmm-2026/jmm26-group.jpg", alt: "Amara Eze with Prof. Iyiola and colleagues in front of her title slide at JMM 2026", caption: "With Prof. Iyiola and colleagues after my talk, A Novel Self-Adaptive Inertial Scheme for Complex Optimization Problems with Applications to Image Processing", date: "2026-01-03" }
+
+  - id: sirw-2025-3mt
+    title: "Three Minute Thesis, Spring into Research Week IV"
+    date: "2025-04"
+    location: "Morgan State University"
+    talk: sirw-2025-3mt
+    photos:
+      - { src: "img/gallery/sirw-2025/three-minute-thesis.jpg", alt: "Amara Eze in a red dress standing beside a screen showing her Three Minute Thesis title slide, with the moderator at a Morgan podium", caption: "My Three Minute Thesis: Adaptive Inertial Algorithms for Equilibrium Problems: A Machine Learning Approach to Heart Disease Prediction", date: "2025-04" }
+
+  - id: sirw-2025
+    title: "Spring into Research Week IV, Morgan State University"
+    date: "2025-04"
+    location: "Baltimore, Maryland"
+    talk: sirw-2025-poster
+    photos:
+      - { src: "img/gallery/sirw-2025/heart-poster.jpg", alt: "Amara Eze beside her poster on adaptive inertial algorithms for heart disease prediction", caption: "My poster, Adaptive Inertial Algorithms for Equilibrium Problems: A Machine Learning Approach to Heart Disease Prediction", date: "2025-04" }
+      - { src: "img/gallery/sirw-2025/poster-plaque.jpg", alt: "Amara Eze outdoors holding an award plaque", caption: "With my plaque for Outstanding Poster Presentation in Computer Science / Mathematics", date: "2025-04" }
+
+  - id: ipc-2025
+    title: "Infinite Possibilities Conference 2025, IMSI"
+    date: "2025-04"
+    location: "Chicago, Illinois"
+    talk: ipc-2025
+    photos:
+      - { src: "img/gallery/ipc-2025/ipc25-talk.jpg", alt: "Amara Eze beside the title slide of her talk at the Infinite Possibilities Conference", caption: "Presenting Efficient Inertial Algorithms for Solving Equilibrium Problems with Applications to Heart Disease Prediction", date: "2025-04-12" }
+
+  - id: icerm
+    title: "ICERM Workshop: Nonlinear Waves, Brown University"
+    date: "2026-04"
+    location: "Providence, Rhode Island"
+    talk: icerm-2026-waves
+    photos:
+      - { src: "img/gallery/icerm/icerm-group.jpg", alt: "Amara Eze with three fellow participants outside the ICERM building", caption: "With fellow participants outside ICERM at the Nonlinear Waves workshop", date: "2026-04" }
+
+  - id: nysrgmc-2026
+    title: "51st New York State Regional Graduate Mathematics Conference, Syracuse University"
+    date: "2026-03"
+    location: "Syracuse, New York"
+    talk: nysrgmc-2026
+    photos:
+      - { src: "img/gallery/research-posters/vip-talk.jpg", alt: "Amara Eze presenting the objectives slide of a talk on a self-adaptive inertial algorithm for variational inclusion problems", caption: "Presenting at Syracuse University", date: "2026-03" }
+
+  - id: diods-2026
+    title: "DIoDS Conference 2026, Harvey Mudd College"
+    date: "2026-02"
+    location: "Claremont, California"
+    talk: diods-2026
+    photos:
+      - { src: "img/gallery/research-posters/kidney-poster.jpg", alt: "Amara Eze beside her poster on kidney disease prediction", caption: "My poster, A Machine Learning Driven Approach to Kidney Disease Prediction Using Inertial Equilibrium Algorithms", date: "2026-02" }
+
+  - id: sairi-mentorship
+    title: "Mentoring at the Summer AI Research Institute (SAIRI)"
+    date: "2026-07"
+    location: "Morgan State University"
+    link: "mentorship/"
+    link_label: "About my mentoring"
+    photos:
+      - { src: "img/gallery/mentorship/poster-group.jpg", alt: "Amara Eze with the student team in front of a poster on respiratory health risk prediction", caption: "With the SAIRI team at our respiratory health risk poster" }
+      - { src: "img/gallery/mentorship/presentation.jpg", alt: "Four students presenting a literature review slide at a Morgan State University podium", caption: "SAIRI students presenting their research" }
+      - { src: "img/gallery/mentorship/team-five.jpg", alt: "Amara Eze with four student researchers in front of a wooden wall", caption: "With student researchers" }
+      - { src: "img/gallery/mentorship/dinner.jpg", alt: "Amara Eze and the team smiling around a dinner table", caption: "Team dinner with the students" }
+
+  - id: portrait
+    title: "Portrait"
+    photos:
+      - { src: "img/gallery/portrait/portrait-2025.jpg", alt: "Portrait of Amara Eze smiling, wearing glasses and a pink hoodie", caption: "Portrait" }
+
+  - id: snas-2026
+    title: "Society of North American Scholars (SNAS) Conference 2026"
+    date: "2026-10"
+    location: "Arlington, Virginia"
+    talk: snas-2026
+    photos:
+      - { src: "img/gallery/snas-2026/kidney-poster-advisor.jpg", alt: "Professor Iyiola and Amara Eze on either side of her kidney disease prediction poster", caption: "With Prof. Iyiola at my poster, Improving Kidney Disease Prediction Using Machine Learning and Inertial Equilibrium Algorithms", date: "2026-10" }
+
+  - id: nsea-2026
+    title: "N-SEA 2026: Human–AI Collaboration, Morgan State University"
+    date: "2026-07"
+    location: "Baltimore, Maryland"
+    talk: nsea-2026
+    photos:
+      - { src: "img/gallery/nsea-2026/third-place-1.jpg", alt: "Amara Eze and a colleague holding a large third-place winner check from the N-SEA 2026 poster competition", caption: "Celebrating third place in the N-SEA 2026 poster competition", date: "2026-07-26" }
+      - { src: "img/gallery/nsea-2026/third-place-2.jpg", alt: "Amara Eze holding the third-place winner check beside a symposium organizer", caption: "Receiving the third-place award at the N-SEA 2026 poster competition", date: "2026-07-26" }
+      - { src: "img/gallery/nsea-2026/overall-best-poster-third.jpg", thumb: "img/gallery/nsea-2026/overall-best-poster-third-sm.jpg", alt: "Award slide showing Amara R Eze's photo on the third-place podium for Overall Best Poster Presentation", caption: "Third place, Overall Best Poster Presentation", date: "2026-07-26" }
+      - { src: "img/gallery/nsea-2026/award-selfie.jpg", alt: "Selfie of Amara Eze with a guest at the N-SEA 2026 award event", caption: "A selfie at the N-SEA 2026 award event", date: "2026-07-26" }

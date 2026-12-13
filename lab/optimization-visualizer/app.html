@@ -1,0 +1,28 @@
+<div class="app-shell">
+  <div>
+    <div class="app-stage">
+      <canvas id="ov-canvas" width="760" height="520" role="img" aria-label="Contour plot of the selected function with optimization paths. Click or press Enter to set a new starting point."></canvas>
+    </div>
+    <p class="app-hint">Click (or tap) anywhere on the landscape to choose a starting point. Keyboard: focus the plot and use the arrow keys to move the start, then press Enter.</p>
+  </div>
+  <form class="app-panel" id="ov-form" onsubmit="return false" aria-label="Optimization visualizer controls">
+    <h2>Controls</h2>
+    <label class="ctl"><span>Landscape</span>
+      <select id="ov-fn">
+        <option value="bowl">Ill-conditioned quadratic bowl</option>
+        <option value="rosen">Rosenbrock's banana valley</option>
+        <option value="himmel">Himmelblau (four minima)</option>
+        <option value="wells">Two Gaussian wells</option>
+      </select></label>
+    <fieldset><legend>Algorithms</legend>
+      <label class="check"><input type="checkbox" name="m" value="gd" checked><span class="swatch" data-sw="0"></span>Gradient descent</label>
+      <label class="check"><input type="checkbox" name="m" value="hb" checked><span class="swatch" data-sw="1"></span>Heavy-ball momentum</label>
+      <label class="check"><input type="checkbox" name="m" value="nes"><span class="swatch" data-sw="2"></span>Nesterov (inertial extrapolation)</label>
+      <label class="check"><input type="checkbox" name="m" value="isa" checked><span class="swatch" data-sw="3"></span>Inertial self-adaptive</label>
+    </fieldset>
+    <div class="ctl"><div class="ctl-row"><span>Step size multiplier</span><output id="ov-lam-o">1.00</output></div><input type="range" id="ov-lam" min="-1.5" max="1.2" step="0.05" value="0" aria-label="Step size multiplier (log scale)"></div>
+    <div class="ctl"><div class="ctl-row"><span>Inertia θ</span><output id="ov-th-o">0.70</output></div><input type="range" id="ov-th" min="0" max="0.95" step="0.01" value="0.7" aria-label="Inertia parameter theta"></div>
+    <div class="app-buttons"><button type="button" class="btn btn-primary btn-sm" id="ov-run">Run</button><button type="button" class="btn btn-ghost btn-sm" id="ov-rand">Random start</button></div>
+    <div class="app-readout" id="ov-out" aria-live="polite">Choose a start point and press Run.</div>
+  </form>
+</div>

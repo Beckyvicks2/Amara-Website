@@ -1,0 +1,39 @@
+# =====================================================================
+#  RESEARCH MENTORSHIP
+#  Students are described by project only (no names) unless a student
+#  has given written permission; then you may add  student: "Name".
+#  contribution notes keep individual vs. team vs. student-led work clear.
+# =====================================================================
+
+program:
+  name: "Summer AI Research Institute (SAIRI)"
+  host: "Center for Equitable Artificial Intelligence and Machine Learning Systems (CEAMLS), Morgan State University"
+  my_role: "Graduate Mentor (faculty mentor: Prof. Olaniyi S. Iyiola)"
+
+cohorts:
+  - year: "2025"
+    theme: "Developing Cutting-Edge Algorithmic Approaches to Refine Machine Learning Systems for Complex Nonlinear Optimization in Biomedical Research"
+    projects:
+      - { title: "Kidney disease prediction", field: "Computer Science" }
+      - { title: "Alzheimer's disease prediction", field: "Computer Science" }
+      - { title: "Parkinson's disease prediction", field: "Computer Science" }
+      - { title: "Stroke prediction", field: "Computer Information Systems & Accounting" }
+
+  - year: "2026"
+    theme: "Optimization Driven Machine Learning Framework for Predicting Respiratory Health Risks Using Urban Environmental Data: Baltimore as a Case Study"
+    projects:
+      - { title: "Asthma prediction", field: "Mechatronics Engineering" }
+      - { title: "Diabetes prediction", field: "Family and Consumer Science" }
+      - { title: "Cancer prediction", field: "Electrical Engineering" }
+      - { title: "Coronary heart disease prediction", field: "Computer Information Systems" }
+
+# How responsibilities were shared (edit to reflect reality precisely)
+contributions:
+  mine: "Graduate mentor: guided students through the mathematical background of the optimization methods, project design, and preparation of research presentations."
+  faculty: "Faculty mentor and grant lead: Prof. Olaniyi S. Iyiola."
+  students: "Each student led their own disease-prediction application, including data preparation, experiments, and presentation."
+review: approved   # approved for now; edit the contributions wording any time
+
+# Upcoming
+upcoming:
+  - { year: "2027", title: "Yale NSF REU: Summer Undergraduate Math Research at Yale (SUMRY)", role: "Graduate Research Fellow", project: "Higher Order Approximations for Special Functions", faculty: "Prof. Olaniyi S. Iyiola (Faculty Research Fellow)" }

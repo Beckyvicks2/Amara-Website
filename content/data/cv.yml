@@ -1,0 +1,56 @@
+# =====================================================================
+#  CV: EDUCATION & APPOINTMENTS
+#  (Publications, talks, awards, teaching, service, and skills are read
+#   from their own files, so the CV page always stays in sync.)
+#  Private details (home address, phone numbers, references) are never
+#  included on the website.
+# =====================================================================
+education:
+  - degree: "Ph.D. in Computational Mathematics"
+    institution: "Morgan State University"
+    location: "Baltimore, Maryland, USA"
+    period: "2023 – 2028 (anticipated)"
+    details:
+      - "Dissertation: Nonlocal Dynamical Systems-Informed Algorithms for Nonlinear Optimization with Applications"
+      - "Advisor: Prof. Olaniyi S. Iyiola"
+      - "Passed oral qualifying examination, March 3, 2026; Ph.D. candidate"
+    gpa: "3.93 / 4.00"
+  - degree: "Graduate study in Mathematics"
+    institution: "Clarkson University"
+    location: "Potsdam, New York, USA"
+    period: "2022 – 2023"
+    details:
+      - "Graduate Research Assistant, Department of Mathematics; transferred to Morgan State University in 2023"
+  - degree: "B.Sc. in Mathematics, First Class Honours"
+    institution: "University of Nigeria, Nsukka"
+    location: "Enugu State, Nigeria"
+    period: "2016 – 2021"
+    details:
+      - "Project: The Number of Subgroups of Groups of Small Orders"
+      - "Advisor: Dr. Chimere S. Anabanti"
+    gpa: "3.70 / 4.00"
+  - degree: "Nigeria Certificate in Education (NCE), Mathematics Education, with Distinction"
+    institution: "Federal College of Education (Technical), Umunze"
+    location: "Anambra State, Nigeria"
+    period: "2012 – 2015"
+    details:
+      - "Project: Problems Facing Teaching and Learning of Mathematics in Secondary Schools in Orumba South Local Government Area"
+      - "Advisor: Dr. Tobechukwu A. Nwamaradi"
+
+# Show GPAs on the website and CV?  (true / false)
+show_gpa: true
+
+appointments:
+  - { title: "Graduate Research Assistant", org: "Department of Industrial and Computational Mathematics, Morgan State University", period: "2023 – present" }
+  - { title: "Graduate Teaching Assistant / Instructor of Record", org: "Department of Industrial and Computational Mathematics, Morgan State University", period: "2023 – present" }
+  - { title: "Graduate Teaching Assistant", org: "Thrive Scholars, Amherst College", period: "2023" }
+  - { title: "Graduate Research Assistant", org: "Department of Mathematics, Clarkson University", period: "2022 – 2023" }
+  - { title: "Elementary Mathematics Instructor", org: "Community Elementary School, Nkpamute-Ulo, Enugu State, Nigeria", period: "2019 – 2022" }
+
+# Short summary used on the industry résumé
+resume_summary: >-
+  Ph.D. candidate in computational mathematics specializing in optimization
+  algorithms and their application to machine learning, healthcare
+  prediction, and image recovery. Four peer-reviewed papers from doctoral research
+  since 2024, more than 20 research presentations, and experience mentoring
+  undergraduate AI research teams. Python, MATLAB, R, and SQL.

@@ -1,0 +1,97 @@
+# =====================================================================
+#  HONORS, AWARDS & TRAVEL GRANTS
+#  category: presentation | poster | academic | scholarship | travel
+#  Optional: image (certificate or photo in static/img/awards/),
+#            link, talk (id from talks.yml)
+#  Award amounts are intentionally not shown on the site.
+# =====================================================================
+
+# --- Honors & awards ---------------------------------------------------
+- id: nsea-2026-poster
+  title: "Best Poster Presentation (Third Place)"
+  organization: "National Symposium on Effective and Ethical Artificial Intelligence (NSEA)"
+  date: "2026-07-26"
+  category: poster
+  description: "Third-place winner of the N-SEA 2026 poster competition at the symposium “Human–AI Collaboration: Empowerment, Agency, and Belonging,” hosted by Morgan State University's Center for Equitable AI & Machine Learning Systems (CEAMLS)."
+  talk: nsea-2026
+
+- id: caarms-2026-poster
+  title: "Angela E. Grant, PhD Poster Award: Best Presentation Style"
+  organization: "Conference for African-American Researchers in the Mathematical Sciences (CAARMS)"
+  date: "2026-06"
+  category: poster
+  description: "Best Presentation Style poster at CAARMS 2026, held at Princeton University."
+  talk: caarms-2026
+
+- id: sirw-2025-poster
+  title: "Outstanding Poster Presentation, Computer Science / Mathematics"
+  organization: "Spring into Research Week IV, Morgan State University"
+  date: "2025-04"
+  category: poster
+  description: "Plaque presented at the Annual Undergraduate and Graduate Research Symposium, Morgan State University, during Spring into Research Week IV (April 2025)."
+  talk: sirw-2025-poster
+
+- id: mathfest-2024-oral
+  title: "Outstanding Graduate Oral Presentation (Third Place)"
+  organization: "National Association of Mathematicians (NAM), Undergraduate MATHFest"
+  date: "2024-09"
+  category: presentation
+  description: "Awarded at the 2024 Conference for Graduate Students in Mathematics, held during NAM Undergraduate MATHFest (hosted by Prairie View A&M University in Houston, Texas), for a talk co-presented with Odirachukwunma Ugwu."
+  talk: mathfest-2024
+
+- id: caarms-2024-poster
+  title: "Angela E. Grant, PhD Poster Award: Best Mathematical Model"
+  organization: "Conference for African-American Researchers in the Mathematical Sciences (CAARMS)"
+  date: "2024-06"
+  category: poster
+  description: "Best Mathematical Model award for my poster at CAARMS 2024, held at Tufts University."
+  talk: caarms-2024
+
+- id: msu-phd-scholarship
+  title: "Ph.D. Scholarship (Full Tuition and Stipend)"
+  organization: "Morgan State University"
+  date: "2023"
+  date_end: "2028"
+  category: scholarship
+  description: "Doctoral scholarship covering full tuition and stipend."
+
+- id: unn-first-class
+  title: "First Class Honours in Mathematics"
+  organization: "University of Nigeria, Nsukka"
+  date: "2021"
+  category: academic
+  description: "B.Sc. Mathematics graduated with First Class Honours."
+
+- id: proswan-2019
+  title: "Certificate of Academic Excellence in Mathematics"
+  organization: "Mathematical Zonal Conference (PROSWAN 2019), Imo State, Nigeria"
+  date: "2019"
+  category: academic
+  description: "Awarded at the 21st Zonal Conference, “Problem Solving, the Way to Nation Building.”"
+
+- id: fce-best-student
+  title: "Best Student, Department of Mathematics Education"
+  organization: "Federal College of Education (Technical), Umunze, Anambra State, Nigeria"
+  date: "2015"
+  category: academic
+  description: "Graduated with a Nigeria Certificate in Education (NCE) with Distinction as the department's best student."
+
+# --- Travel grants -----------------------------------------------------
+- { id: tg-icerm-2026-12, title: "ICERM–NSF Travel Award", organization: "ICERM, Brown University (NSF Mathematical Sciences Institute)", date: "2026-12", category: travel, description: "Hot Topics Workshop: AI-Assisted Coding for Mathematical Exploration." }
+- { id: tg-siam-mds26, title: "SIAM–NSF Travel Award", organization: "Society for Industrial and Applied Mathematics", date: "2026-11", category: travel, description: "SIAM Conference on Mathematics of Data Science (MDS26), Salt Lake City, Utah.", talk: mds26 }
+- { id: tg-snas-2026, title: "Doctoral Research Grant", organization: "Society of North American Scholars (SNAS)", date: "2026-10", category: travel, description: "SNAS Conference at George Mason University, Arlington, Virginia.", talk: snas-2026 }
+- { id: tg-icerm-2026-09, title: "ICERM–NSF Travel Award", organization: "ICERM, Brown University (NSF Mathematical Sciences Institute)", date: "2026-09", category: travel, description: "Hot Topics Workshop: Extreme and Rare Events: Modeling, Algorithms, and Applications." }
+- { id: tg-ams-icm-2026, title: "AMS Travel Grant", organization: "American Mathematical Society", date: "2026-07", category: travel, description: "International Congress of Mathematicians, Philadelphia, Pennsylvania." }
+- { id: tg-caarms-2026, title: "CAARMS Travel Grant", organization: "CAARMS", date: "2026-06", category: travel, description: "CAARMS 2026, Princeton, New Jersey.", talk: caarms-2026 }
+- { id: tg-icerm-2026-05, title: "ICERM–NSF Travel Award", organization: "ICERM, Brown University (NSF Mathematical Sciences Institute)", date: "2026-05", category: travel, description: "Asynchronous Methods for Numerical Linear Algebra." }
+- { id: tg-icerm-2026-04, title: "ICERM–NSF Travel Award", organization: "ICERM, Brown University (NSF Mathematical Sciences Institute)", date: "2026-04", category: travel, description: "Nonlinear Waves: From Theoretical and Computational Advances to Experimental Observations.", talk: icerm-2026-waves }
+- { id: tg-nysrgmc-2026, title: "Conference Travel Grant", organization: "51st Annual New York State Regional Graduate Mathematics Conference", date: "2026-03", category: travel, description: "Syracuse University, Syracuse, New York.", talk: nysrgmc-2026 }
+- { id: tg-diods-2026, title: "Conference Travel Grant", organization: "Driving the Impact of Data Science (DIoDS) Conference", date: "2026-02", category: travel, description: "Harvey Mudd College, Claremont, California.", talk: diods-2026 }
+- { id: tg-ams-jmm-2026, title: "AMS Travel Grant", organization: "American Mathematical Society", date: "2026-01", category: travel, description: "Joint Mathematics Meetings, Washington, DC.", talk: jmm-2026 }
+- { id: tg-imsi-2025, title: "IMSI Travel Award", organization: "Institute for Mathematical and Statistical Innovation", date: "2025-04", category: travel, description: "Infinite Possibilities Conference, University of Chicago.", talk: ipc-2025 }
+- { id: tg-nam-2024, title: "NAM Travel Grant", organization: "National Association of Mathematicians", date: "2024-09", category: travel, description: "NAM Undergraduate MATHFest, hosted by Prairie View A&M University in Houston, Texas.", talk: mathfest-2024 }
+- { id: tg-caarms-2024, title: "CAARMS Travel Grant", organization: "CAARMS", date: "2024-06", category: travel, description: "CAARMS 2024, Medford, Massachusetts.", talk: caarms-2024 }
+- { id: tg-la24, title: "Conference Travel Award", organization: "SIAM Conference on Applied Linear Algebra (LA24)", date: "2024-05", category: travel, description: "LA24, Paris, France.", talk: la24 }
+- { id: tg-icerm-2024, title: "ICERM–NSF Travel Award", organization: "ICERM, Brown University (NSF Mathematical Sciences Institute)", date: "2024-04", category: travel, description: "Nonlocality: Challenges in Modeling and Simulation." }
+- { id: tg-siam-pp24, title: "SIAM–NSF Travel Award", organization: "Society for Industrial and Applied Mathematics", date: "2024-03", category: travel, description: "SIAM Conference on Parallel Processing for Scientific Computing (PP24), Baltimore.", talk: pp24 }
+- { id: tg-awm-2023, title: "AWM–NSF Travel Award", organization: "Association for Women in Mathematics", date: "2023-09", category: travel, description: "AWM Research Symposium, Clark Atlanta University.", talk: awm-symposium-2023 }

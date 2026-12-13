@@ -1,0 +1,139 @@
+# =====================================================================
+#  PH.D. JOURNEY TIMELINE
+#  Each milestone becomes an expandable card. Add new ones anywhere;
+#  they are sorted by date automatically.
+#  phase:   foundations | doctoral | upcoming
+#  kind:    education | milestone | conference | publication | award |
+#           mentorship | teaching | project | transition
+#  Optional: body (longer text, Markdown/LaTeX allowed), photos (list of
+#           {src, alt}), links (list of {label, url}), certificate (file),
+#           review: pending  (hide until you approve the wording)
+# =====================================================================
+
+- date: "2015"
+  phase: foundations
+  kind: education
+  title: "Nigeria Certificate in Education, with Distinction"
+  place: "Federal College of Education (Technical), Umunze"
+  summary: "Completed an NCE in Mathematics Education with Distinction and was named best student in the Department of Mathematics Education."
+
+- date: "2019"
+  phase: foundations
+  kind: teaching
+  title: "Teaching elementary mathematics"
+  place: "Community Elementary School, Nkpamute-Ulo, Enugu State"
+  summary: "Taught elementary mathematics from 2019 to 2022, an experience that continues to shape how I explain ideas to beginners."
+
+- date: "2021"
+  phase: foundations
+  kind: education
+  title: "B.Sc. Mathematics, First Class Honours"
+  place: "University of Nigeria, Nsukka"
+  summary: "Graduated with First Class Honours. Undergraduate project on the number of subgroups of groups of small order, which led to a co-authored paper in finite group theory."
+  links:
+    - { label: "Related publication", url: "publications/anabanti-2022-nonpower-subgroups/" }
+
+- date: "2022-08"
+  phase: doctoral
+  kind: transition
+  title: "Beginning doctoral studies at Clarkson University"
+  place: "Potsdam, New York"
+  summary: "Started graduate study in mathematics and worked as a Graduate Research Assistant, presenting in seminars on numerical analysis, optimization, and computational mathematics."
+
+- date: "2023-08"
+  phase: doctoral
+  kind: transition
+  title: "Transition to Morgan State University"
+  place: "Baltimore, Maryland"
+  summary: "Joined the Ph.D. program in the Department of Industrial and Computational Mathematics under the supervision of Prof. Olaniyi S. Iyiola, with a full-tuition-and-stipend scholarship. Began teaching as an instructor."
+
+- date: "2023-10"
+  phase: doctoral
+  kind: conference
+  title: "First research presentations on variational inclusions"
+  place: "AWM Research Symposium, Atlanta, and Morgan State University"
+  summary: "Presented an efficient iterative scheme for variational inclusion problems at the AWM Research Symposium, Morgan Techfest, and Morgan's 25th Anniversary research symposium."
+  links:
+    - { label: "All talks", url: "talks/" }
+
+- date: "2024-04"
+  phase: doctoral
+  kind: publication
+  title: "First doctoral publication"
+  place: "Mathematical Methods in the Applied Sciences"
+  summary: "An inertial-like Tseng's extragradient method for pseudomonotone variational inequalities in reflexive Banach spaces."
+  links:
+    - { label: "Read the paper", url: "publications/mewomo-2024-inertial-tseng-reflexive-banach/" }
+
+- date: "2024-05"
+  phase: doctoral
+  kind: conference
+  title: "International presentation at SIAM LA24"
+  place: "Paris, France"
+  summary: "Presented a new self-adaptive inertial algorithm for variational inclusion problems at the SIAM Conference on Applied Linear Algebra."
+
+- date: "2024-06"
+  phase: doctoral
+  kind: award
+  title: "First research awards"
+  place: "CAARMS 2024 and NAM MATHFest 2024"
+  summary: "Best Mathematical Model poster award at CAARMS 2024, followed by an Outstanding Graduate Oral Presentation award (third place) at NAM Undergraduate MATHFest."
+  links:
+    - { label: "Honors & awards", url: "awards/" }
+
+- date: "2025-06"
+  phase: doctoral
+  kind: mentorship
+  title: "Mentoring undergraduate AI researchers"
+  place: "CEAMLS Summer AI Research Institute, Morgan State University"
+  summary: "Served as graduate mentor for undergraduate teams applying optimization-driven machine learning to disease prediction."
+  links:
+    - { label: "Mentorship", url: "mentorship/" }
+
+- date: "2025-09"
+  phase: doctoral
+  kind: publication
+  title: "Bilevel variational inequalities paper published"
+  place: "Results in Mathematics"
+  summary: "A single-projection scheme for bilevel variational inequality problems, with an application to fractional programming."
+  links:
+    - { label: "Read the paper", url: "publications/alakoya-2025-single-projection-bilevel-vi/" }
+
+- date: "2026-03-03"
+  phase: doctoral
+  kind: milestone
+  title: "Passed the oral qualifying examination"
+  place: "Morgan State University"
+  summary: "Passed the oral qualifying examination on March 3, 2026, and advanced to Ph.D. candidacy."
+  highlight: true
+
+- date: "2026-06"
+  phase: doctoral
+  kind: award
+  title: "Poster awards at CAARMS 2026 and NSEA 2026"
+  place: "Princeton, New Jersey and Baltimore, Maryland"
+  summary: "Best Presentation Style poster at CAARMS 2026 and Best Poster Presentation (third place) at NSEA 2026."
+
+- date: "2026-08"
+  phase: doctoral
+  kind: publication
+  title: "First-author and medical-diagnosis papers published"
+  place: "Journal of Computational and Applied Mathematics; Axioms"
+  summary: "A first-author paper on an enhanced Mann-type algorithm with applications in image recovery, and a paper on split pseudomonotone equilibrium problems with applications in machine learning for medical diagnosis."
+  links:
+    - { label: "Publications", url: "publications/" }
+
+- date: "2026-11"
+  phase: doctoral
+  kind: conference
+  title: "Presenting at SIAM Mathematics of Data Science"
+  place: "Salt Lake City, Utah"
+  summary: "Presented a self-adaptive inertial Mann-type algorithm with applications to image reconstruction at MDS26, supported by a SIAM–NSF travel award."
+
+- date: "2028"
+  phase: upcoming
+  kind: milestone
+  title: "Dissertation defense and graduation (anticipated)"
+  place: "Morgan State University"
+  summary: "Dissertation: Nonlocal Dynamical Systems-Informed Algorithms for Nonlinear Optimization with Applications."
+  highlight: true

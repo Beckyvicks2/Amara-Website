@@ -1,0 +1,41 @@
+# =====================================================================
+#  SKILLS & PROFESSIONAL DEVELOPMENT
+#  No percentage ratings: each skill lists concrete evidence instead.
+#  certification status: completed | in-progress
+# =====================================================================
+areas:
+  - name: "Mathematical modeling"
+    items: ["Variational inequality and equilibrium formulations", "Split and bilevel problem formulations", "Fractional (nonlocal-in-time) dynamical systems"]
+    evidence: "Peer-reviewed articles in Axioms, JCAM, Results in Mathematics, and MMAS"
+  - name: "Numerical analysis & algorithms"
+    items: ["Convergence analysis (weak and strong)", "Inertial, Mann-type, and extragradient methods", "Self-adaptive step-size design"]
+    evidence: "Algorithm design and proofs in published work; more than 20 research presentations"
+  - name: "Optimization"
+    items: ["Constrained nonlinear optimization", "Monotone and pseudomonotone operators", "Fixed-point methods", "Optimal control test problems"]
+    evidence: "Dissertation research; MMAS 2024 numerical experiments on optimal control"
+  - name: "Machine learning"
+    items: ["Classification for disease prediction", "Optimization-driven model training", "Model evaluation and benchmarking"]
+    evidence: "Axioms 2026 paper; SAIRI mentorship projects"
+  - name: "Statistical analysis & data visualization"
+    items: ["Exploratory data analysis", "Performance metrics", "Scientific figures and dashboards"]
+    evidence: "Healthcare and environmental health case studies"
+  - name: "Computational research & scientific communication"
+    items: ["Reproducible numerical experiments", "LaTeX manuscripts and posters", "Teaching and mentoring"]
+    evidence: "Poster and oral presentation awards; instructor of record since 2023"
+
+tools:
+  - { group: "Programming", items: ["Python", "MATLAB", "R", "SQL"] }
+  - { group: "Scientific workflow", items: ["Jupyter Notebook", "Git", "LaTeX"] }
+  - { group: "Data & statistics", items: ["Tableau", "SPSS"] }
+  - { group: "Mathematical software", items: ["GAP (computational group theory)"] }
+  - { group: "Office", items: ["Microsoft Word", "Excel", "PowerPoint", "CorelDRAW"] }
+
+certifications:
+  - { title: "Python for Data Science", provider: "Udemy", date: "January 2025", status: completed }
+  - { title: "Machine Learning A–Z: ML, DL, AI with AWS, Python & R", provider: "Udemy", status: in-progress }
+  - { title: "Google Data Analytics Professional Certificate", provider: "Coursera", status: in-progress }
+  - { title: "Teachers Registration Council of Nigeria (TRCN) Certificate", provider: "TRCN", date: "2015", status: completed }
+
+development:
+  - "ICERM workshops (Brown University) on nonlocality, nonlinear waves, asynchronous numerical linear algebra, extreme events, and AI-assisted coding for mathematics"
+  - "The Discussion Project (WCEPS), 2024 and 2025"

@@ -1,0 +1,94 @@
+# =====================================================================
+#  SITE SETTINGS & PROFILE
+#  This is the main file to edit for your name, links, and intro text.
+#  Tip: text after a "#" is a comment and is ignored by the website.
+# =====================================================================
+
+# --- Deployment -------------------------------------------------------
+# The full public address of the site, WITHOUT a trailing slash.
+# Examples:  https://beckyvicks2.github.io        (user site)
+#            https://beckyvicks2.github.io/website  (project repository)
+#            https://www.amaraeze.com            (custom domain)
+# Leave empty until you know it; canonical URLs and the sitemap are
+# generated once it is filled in.
+url: "https://beckyvicks2.github.io"
+
+# Show items marked "review: pending" (drafts) on the public site?
+# Keep this false. Drafts are always visible in the local preview
+# (npm run dev) with a yellow "Draft" banner so you can review them.
+publish_drafts: false
+
+language: en
+title: "Amara Rebecca Eze"
+description: "Ph.D. Candidate in Industrial and Computational Mathematics at Morgan State University. Research in nonlinear optimization, variational inequalities, fractional dynamical systems, and optimization-driven machine learning for healthcare."
+tagline: "Bridging Mathematics, Artificial Intelligence, and Real-World Impact."
+
+# --- Profile ----------------------------------------------------------
+profile:
+  name: "Amara Rebecca Eze"
+  short_name: "Amara Eze"
+  former_name: "Amara R. Oodo"      # used on earlier publications
+  initials: "A.R.E"
+  position: "Ph.D. Candidate"
+  department: "Department of Industrial and Computational Mathematics"
+  institution: "Morgan State University"
+  location: "Baltimore, Maryland"
+  advisor: "Prof. Olaniyi S. Iyiola"
+  anticipated_graduation: "2028"
+  # Put photos in static/img/. Leave photo empty "" to show the A.R.E monogram.
+  # Headshot. Either a single file, e.g. "img/my-photo.jpg", or a base name
+  # with -480/-960 .jpg and .webp versions (as below, for faster loading).
+  photo: "img/amara-headshot"
+  photo_alt: "Portrait of Amara Rebecca Eze"
+
+  # Short introduction shown on the homepage (2–3 sentences).
+  intro: >-
+    I am a Ph.D. candidate in Industrial and Computational Mathematics at
+    Morgan State University, working with Prof. Olaniyi S. Iyiola. I design
+    and analyze inertial, self-adaptive iterative algorithms for variational
+    inequalities, equilibrium problems, and fixed-point problems, and I study
+    how these methods can make machine learning and image recovery more
+    reliable, with applications in healthcare and environmental health.
+
+# --- Contact & profiles (leave a value empty "" to hide that link) ----
+links:
+  email_primary: "amara.eze@morgan.edu"
+  email_secondary: "amara.rebecca.eze@gmail.com"
+  google_scholar: "https://scholar.google.com/citations?user=9vJlQBwAAAAJ&hl=en"
+  linkedin: "https://www.linkedin.com/in/amara-eze-569b59259/"
+  orcid: "https://orcid.org/0009-0008-6778-2891"
+  github: "https://github.com/Beckyvicks2"
+
+# --- Downloads ----------------------------------------------------------
+cv:
+  academic_pdf: "files/cv/Amara_Eze_CV.pdf"
+  resume_pdf: "files/cv/Amara_Eze_Resume.pdf"
+  last_updated: "December 2026"
+
+# --- Homepage "highlights" (short facts; edit freely) -----------------
+highlights:
+  - label: "Peer-reviewed articles"
+    auto: publications_published      # counted automatically
+  - label: "Talks & presentations"
+    auto: talks_presented
+  - label: "Honors & awards"
+    auto: awards_honors
+  - label: "Travel grants"
+    auto: awards_travel
+
+# --- Research interests shown on the homepage --------------------------
+interests:
+  - "Nonlinear optimization"
+  - "Variational inequalities & inclusions"
+  - "Fixed-point theory"
+  - "Fractional dynamical systems"
+  - "Inertial & self-adaptive algorithms"
+  - "Machine learning for healthcare"
+  - "Image reconstruction"
+  - "Optimal control"
+
+# --- Social sharing image (1200×630), relative to static/ -------------
+og_image: "img/og-image.png"
+
+# Custom domain (optional), e.g. "www.amaraeze.com". Leave empty for GitHub Pages default.
+custom_domain: ""

@@ -1,0 +1,66 @@
+# =====================================================================
+#  MATH LAB  (interactive applications)
+#  Each live app lives in its own folder:  lab/<id>/index.html + app.js
+#  (see README › "Add a Math Lab app"). Set status: coming-soon to show
+#  a placeholder card until the app is ready.
+#  preview: an image in static/img/lab/ (optional; a generated
+#           illustration is used otherwise)
+# =====================================================================
+- id: optimization-visualizer
+  title: "Geometric Optimization Visualizer"
+  status: live
+  illustration: contours
+  description: "Click anywhere on a landscape and watch gradient descent, heavy-ball momentum, Nesterov acceleration, and an inertial self-adaptive method race to the minimum."
+  background: "Inertial methods extrapolate along the previous step, $w_n = x_n + \\theta(x_n - x_{n-1})$, mimicking a heavy ball rolling downhill. Self-adaptive steps shrink only when the local curvature demands it."
+  related: [nonlinear-optimization, inertial-algorithms]
+  source: ""
+
+- id: projection-explorer
+  title: "Convex Set & Projection Explorer"
+  status: live
+  illustration: projection
+  description: "Drag a point and see its metric projection onto disks, boxes, half-spaces, and polygons; then watch alternating projections and Dykstra's algorithm find a point in the intersection of two sets."
+  background: "The projection $P_C(x) = \\arg\\min_{y\\in C}\\|x-y\\|$ is the workhorse of every projection-type method for variational inequalities. It is characterized by $\\langle x - P_C x,\\, y - P_C x\\rangle \\le 0$ for all $y \\in C$."
+  related: [variational-inequalities, nonlinear-optimization]
+  source: ""
+
+- id: algorithm-lab
+  title: "Numerical Algorithm Comparison Lab"
+  status: live
+  chart: true          # loads Chart.js for this app
+  illustration: spiral
+  description: "Generate a random monotone variational inequality and compare the projected gradient method, Korpelevich's extragradient method, Tseng's forward-backward-forward method, and an inertial self-adaptive Tseng method."
+  background: "For monotone (not strongly monotone) operators, the plain projected gradient iteration can fail to converge, while extragradient-type methods converge. Inertia and adaptive steps often reduce the number of iterations further."
+  related: [variational-inequalities, inertial-algorithms]
+  source: ""
+
+- id: image-recovery
+  title: "Image Recovery Demo"
+  status: live
+  chart: true
+  illustration: image
+  description: "Blur and add noise to an image, then restore it with a plain forward-backward method and an inertial self-adaptive variant, comparing image quality (PSNR) iteration by iteration."
+  background: "Deblurring solves $\\min_x \\tfrac12\\|Ax-b\\|^2 + \\lambda R(x)$. Forward-backward splitting alternates a gradient step on the data term with a proximal step on the regularizer; inertia accelerates it."
+  related: [image-reconstruction, inertial-algorithms]
+  source: ""
+
+- id: fractional-visualizer
+  title: "Fractional Dynamical Systems Visualizer"
+  status: coming-soon
+  illustration: fractional
+  description: "Explore how the fractional order α changes the memory and decay of nonlocal-in-time dynamical systems, compared with classical exponential decay."
+  related: [fractional-systems]
+
+- id: ml-classifier
+  title: "Machine Learning Classification Visualizer"
+  status: coming-soon
+  illustration: network
+  description: "Train a simple classifier on 2D data and watch decision boundaries evolve as different optimization algorithms train it."
+  related: [machine-learning]
+
+- id: transform-3d
+  title: "3D Geometric Transformation Explorer"
+  status: coming-soon
+  illustration: lattice
+  description: "Apply rotations, shears, and projections to three-dimensional objects and see the matrices behind them."
+  related: [computational-mathematics]

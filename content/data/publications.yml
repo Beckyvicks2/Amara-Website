@@ -1,0 +1,195 @@
+# =====================================================================
+#  PUBLICATIONS
+#  One entry per output. Copy an existing entry, paste it at the top,
+#  and change the values. Every entry gets its own page automatically:
+#     publications/<id>/
+#
+#  status:  published | accepted | preprint | submitted | in-preparation
+#           ("submitted" and "in-preparation" are only shown if you also
+#            set  public: true  — you decide what is disclosed.)
+#  type:    journal | conference | preprint | other
+#  me:      true  marks you in the author list (shown in bold)
+#  abstract: paste the official abstract here (leave "" if not yet added)
+#  summary:  a short plain-language summary written for this site
+#  pdf:     path to an authorized PDF in static/files/papers/ (optional)
+#  code:    link to source code (optional)
+#  areas:   ids from research.yml (links the paper to research cards)
+#  BibTeX is generated automatically, or paste your own under  bibtex: |
+# =====================================================================
+
+- id: iyiola-2026-split-pseudomonotone-equilibrium
+  title: "Solving Split Pseudomonotone Equilibrium Problems with Multiple Output Sets: Applications in Machine Learning for Medical Diagnosis"
+  authors:
+    - { name: "Olaniyi S. Iyiola" }
+    - { name: "Amara R. Eze", me: true }
+    - { name: "Timilehin O. Alakoya" }
+    - { name: "Oluwatosin T. Mewomo" }
+    - { name: "Wisdom Attipoe" }
+  venue: "Axioms"
+  publisher: "MDPI"
+  volume: "15"
+  issue: "9"
+  article: "627"
+  year: 2026
+  date: "2026-08-22"
+  status: published
+  type: journal
+  doi: "10.3390/axioms15090627"
+  url: "https://www.mdpi.com/2075-1680/15/9/627"
+  open_access: true
+  pdf: ""
+  code: ""
+  abstract: ""
+  summary: >-
+    Introduces the split pseudomonotone equilibrium problem with multiple
+    output sets and proposes an inertial iterative method with self-adaptive
+    step sizes, with a convergence proof. The method is applied to
+    classification tasks on diabetes, chronic kidney disease, heart disease,
+    and breast cancer datasets.
+  keywords: ["split inverse problems", "equilibrium problems", "pseudomonotonicity", "Mann algorithm", "inertial technique", "medical diagnosis classification"]
+  areas: [variational-inequalities, inertial-algorithms, machine-learning, healthcare-analytics, fixed-point]
+
+- id: eze-2026-enhanced-mann-type-image-recovery
+  title: "An Enhanced Mann-Type Algorithm for Split Equality Monotone Variational Inclusions and Fixed Point Problems: Applications in Image Recovery"
+  authors:
+    - { name: "Amara R. Eze", me: true }
+    - { name: "Madushi U. Wickramasinghe" }
+    - { name: "Timilehin O. Alakoya" }
+    - { name: "Oluwatosin T. Mewomo" }
+    - { name: "Olaniyi S. Iyiola" }
+  venue: "Journal of Computational and Applied Mathematics"
+  publisher: "Elsevier"
+  volume: "487"
+  article: "117722"
+  year: 2026
+  date: "2026-04"
+  status: published
+  type: journal
+  doi: "10.1016/j.cam.2026.117722"
+  url: "https://doi.org/10.1016/j.cam.2026.117722"
+  pdf: ""
+  code: ""
+  abstract: ""
+  summary: >-
+    Develops an enhanced Mann-type iterative algorithm for split equality
+    monotone variational inclusion and fixed-point problems, and applies it
+    to image recovery.
+  keywords: ["Mann-type algorithm", "split equality problems", "monotone variational inclusions", "fixed point problems", "image recovery"]
+  areas: [variational-inequalities, fixed-point, inertial-algorithms, image-reconstruction]
+  demo: lab/image-recovery/
+
+- id: alakoya-2025-single-projection-bilevel-vi
+  title: "An Efficient Single Projection Scheme for Solving Bilevel Variational Inequality Problems: Application to Fractional Programming Problem"
+  authors:
+    - { name: "Timilehin O. Alakoya" }
+    - { name: "Amara R. Eze", me: true }
+    - { name: "Olaniyi S. Iyiola" }
+    - { name: "Oluwatosin T. Mewomo" }
+    - { name: "Odirachukwunma U. Ugwu" }
+  venue: "Results in Mathematics"
+  publisher: "Springer Nature"
+  volume: "80"
+  issue: "7"
+  article: "214"
+  year: 2025
+  date: "2025-09-29"
+  status: published
+  type: journal
+  doi: "10.1007/s00025-025-02528-w"
+  url: "https://doi.org/10.1007/s00025-025-02528-w"
+  pdf: ""
+  code: ""
+  abstract: ""
+  summary: >-
+    Proposes a single-projection method for bilevel monotone variational
+    inequality problems in Hilbert spaces. Inertial extrapolation and
+    self-adaptive step sizes accelerate convergence, and each iteration
+    needs only one projection onto a half-space. Strong convergence is
+    proved, and the method is extended to fractional programming problems.
+  keywords: ["bilevel variational inequalities", "single projection", "inertial technique", "self-adaptive step size", "fractional programming"]
+  areas: [variational-inequalities, inertial-algorithms, nonlinear-optimization]
+
+- id: mewomo-2024-inertial-tseng-reflexive-banach
+  title: "An Inertial-Like Tseng's Extragradient Method for Solving Pseudomonotone Variational Inequalities in Reflexive Banach Spaces"
+  authors:
+    - { name: "Oluwatosin T. Mewomo" }
+    - { name: "Timilehin O. Alakoya" }
+    - { name: "Amara Eze", me: true }
+    - { name: "Olaniyi S. Iyiola" }
+  venue: "Mathematical Methods in the Applied Sciences"
+  publisher: "Wiley"
+  volume: "47"
+  issue: "12"
+  pages: "9637–9668"
+  year: 2024
+  date: "2024-04-20"
+  status: published
+  type: journal
+  doi: "10.1002/mma.10087"
+  url: "https://doi.org/10.1002/mma.10087"
+  pdf: ""
+  code: ""
+  abstract: ""
+  summary: >-
+    Proposes an inertial-like Tseng extragradient method with a
+    non-monotonic self-adaptive step size for pseudomonotone variational
+    inequalities in reflexive Banach spaces, avoiding line searches. Strong
+    convergence is proved without sequential weak continuity, with
+    applications to constrained convex minimization and numerical
+    experiments on optimal control problems.
+  keywords: ["Tseng's extragradient method", "pseudomonotone operators", "reflexive Banach spaces", "self-adaptive step size", "optimal control"]
+  areas: [variational-inequalities, inertial-algorithms, optimal-control, nonlinear-optimization]
+
+- id: anabanti-2022-nonpower-subgroups
+  title: "A Question of Zhou, Shi and Duan on Nonpower Subgroups of Finite Groups"
+  authors:
+    - { name: "Chimere S. Anabanti" }
+    - { name: "A. B. Aroh" }
+    - { name: "S. B. Hart" }
+    - { name: "Amara R. Oodo", me: true }
+  name_note: "Published under my former name, Amara R. Oodo."
+  venue: "Quaestiones Mathematicae"
+  publisher: "Taylor & Francis / NISC"
+  volume: "45"
+  issue: "6"
+  pages: "901–910"
+  year: 2022
+  date: "2022"
+  status: published
+  type: journal
+  doi: "10.2989/16073606.2021.1924891"
+  url: "https://doi.org/10.2989/16073606.2021.1924891"
+  pdf: ""
+  code: ""
+  abstract: ""
+  summary: >-
+    A contribution to finite group theory on nonpower subgroups, answering
+    a question posed by Zhou, Shi and Duan. This work grew out of my
+    undergraduate research on subgroups of groups of small order.
+  keywords: ["finite groups", "nonpower subgroups", "group theory"]
+  areas: [computational-mathematics]
+
+# --- Manuscripts in preparation ---------------------------------------
+# These stay hidden until you set  public: true.
+- id: eze-iyiola-nonlocal-fbf-split-mixed-vi
+  title: "Non Local-In-Time Forward Backward Forward Dynamical Systems for Split Mixed Variational Inequalities: Convergence and Mittag-Leffler Stability"
+  authors:
+    - { name: "Amara R. Eze", me: true }
+    - { name: "Olaniyi S. Iyiola" }
+  year: 2026
+  status: in-preparation
+  type: preprint
+  public: false
+  areas: [fractional-systems, variational-inequalities]
+
+- id: eze-iyiola-patrick-fractional-optimization
+  title: "Novel Coupling of Fractional Dynamical Systems and Nonlinear Optimizations with Applications"
+  authors:
+    - { name: "Amara R. Eze", me: true }
+    - { name: "Olaniyi S. Iyiola" }
+    - { name: "Peter Patrick" }
+  year: 2026
+  status: in-preparation
+  type: preprint
+  public: false
+  areas: [fractional-systems, nonlinear-optimization]

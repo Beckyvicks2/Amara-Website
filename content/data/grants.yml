@@ -1,0 +1,10 @@
+# =====================================================================
+#  RESEARCH FUNDING (shown on the Research page and CV)
+#  Dollar amounts are intentionally not displayed.
+#  Only add pending proposals once they are awarded.
+# =====================================================================
+- { year: "2027", funder: "National Science Foundation REU (Yale SUMRY)", title: "Higher Order Approximations for Special Functions", role: "Graduate Research Fellow", lead: "Prof. Olaniyi S. Iyiola (Faculty Research Fellow)" }
+- { year: "2026", funder: "CEAMLS Summer AI Research Institute, Morgan State University", title: "Optimization Driven Machine Learning Framework for Predicting Respiratory Health Risks Using Urban Environmental Data: Baltimore as a Case Study", role: "Graduate Mentor", lead: "Prof. Olaniyi S. Iyiola (Faculty Mentor)" }
+- { year: "2025–2026", funder: "Transform Morgan Research Grant, Morgan State University", title: "Improving Machine Learning Algorithms for Nonlinear Optimization Problems in Community-Focused Applications through Innovative Iterative Methods", role: "Research Associate", lead: "Prof. Olaniyi S. Iyiola (Principal Investigator)" }
+- { year: "2025", funder: "CEAMLS Summer AI Research Institute, Morgan State University", title: "Developing Cutting-Edge Algorithmic Approaches to Refine Machine Learning Systems for Complex Nonlinear Optimization in Biomedical Research", role: "Graduate Mentor", lead: "Prof. Olaniyi S. Iyiola (Faculty Mentor)" }
+- { year: "2024", funder: "Office of Title III, Morgan State University", title: "Developing Efficient Algorithms for Solving Nonlinear Optimizations with Applications to Image Reconstruction Problems", role: "Research Associate", lead: "Prof. Olaniyi S. Iyiola (Principal Investigator)" }

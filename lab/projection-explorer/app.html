@@ -1,0 +1,23 @@
+<div class="app-shell">
+  <div>
+    <div class="app-stage">
+      <canvas id="pe-canvas" width="760" height="520" role="img" aria-label="Convex sets with a draggable point and its projection. Use arrow keys to move the point when the plot is focused."></canvas>
+    </div>
+    <p class="app-hint">Drag the point (or focus the plot and use the arrow keys). Hold Shift with the arrow keys for larger moves.</p>
+  </div>
+  <form class="app-panel" id="pe-form" onsubmit="return false" aria-label="Projection explorer controls">
+    <h2>Controls</h2>
+    <fieldset><legend>Mode</legend>
+      <label class="check"><input type="radio" name="mode" value="single" checked> Project onto one set</label>
+      <label class="check"><input type="radio" name="mode" value="pair"> Find a point in the intersection of two sets</label>
+    </fieldset>
+    <label class="ctl"><span>Set A</span><select id="pe-a"><option value="disk">Disk</option><option value="box">Box</option><option value="half">Half-space</option><option value="poly" selected>Polygon</option></select></label>
+    <label class="ctl" id="pe-b-wrap"><span>Set B</span><select id="pe-b"><option value="disk" selected>Disk</option><option value="box">Box</option><option value="half">Half-space</option><option value="poly">Polygon</option></select></label>
+    <fieldset id="pe-alg"><legend>Algorithms (intersection mode)</legend>
+      <label class="check"><input type="checkbox" id="pe-pocs" checked><span class="swatch" data-sw="1"></span>Alternating projections</label>
+      <label class="check"><input type="checkbox" id="pe-dyk" checked><span class="swatch" data-sw="3"></span>Dykstra's algorithm</label>
+    </fieldset>
+    <label class="check"><input type="checkbox" id="pe-hyper" checked> Show supporting line at the projection</label>
+    <div class="app-readout" id="pe-out" aria-live="polite"></div>
+  </form>
+</div>

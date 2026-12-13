@@ -1,0 +1,409 @@
+# =====================================================================
+#  CONFERENCES, TALKS & WORKSHOPS
+#  type:  oral | poster | three-minute-thesis | seminar | workshop |
+#         attendance | presentation   ("presentation" = format not yet
+#         specified; change it to oral or poster when you can)
+#  Formats for MDS26, SNAS, NYSRGMC, DIoDS, JMM 2026, the 2025 Graduate
+#  Symposium and LA24 were set to "oral" from Prof. Iyiola's website;
+#  PP24, IPC 2025 and ICM@ICM 2026 (oral) and the 2023 AWM Symposium
+#  (poster) and SNAS 2026 (poster) from your photos.
+#  Optional: with: "Co-presenter name"
+#  lat/lng place the event on the map (look up on any map site).
+#  Optional: abstract, slides (file in static/files/talks/), poster,
+#            photos (list of image paths), website, award (award id)
+#  Newest first is easiest to maintain, but order doesn't matter.
+# =====================================================================
+
+- id: mds26
+  date: "2026-11-19"
+  title: "A Self-Adaptive Inertial Mann-Type Algorithm for Nonlinear Optimization with Applications to Image Reconstruction"
+  event: "SIAM Conference on Mathematics of Data Science (MDS26)"
+  organizer: "Society for Industrial and Applied Mathematics (SIAM)"
+  city: "Salt Lake City, Utah"
+  country: "USA"
+  lat: 40.7608
+  lng: -111.8910
+  type: oral
+  areas: [image-reconstruction, inertial-algorithms]
+
+- id: snas-2026
+  date: "2026-10"
+  title: "Improving Kidney Disease Prediction Using Machine Learning and Inertial Equilibrium Algorithms"
+  event: "Society of North American Scholars (SNAS) Conference: Trustworthy Innovation, Learning, & Human Development in the Age of Intelligent Systems"
+  organizer: "Society of North American Scholars; hosted at George Mason University"
+  city: "Arlington, Virginia"
+  country: "USA"
+  lat: 38.8851
+  lng: -77.1013
+  type: poster
+  areas: [disease-prediction, machine-learning]
+
+- id: nsea-2026
+  date: "2026-07-26"
+  title: "Optimization-Enhanced Machine Learning for Respiratory Health Risk Prediction Using Environmental Justice Index Data: A Baltimore Case Study"
+  event: "National Symposium on Effective and Ethical Artificial Intelligence (NSEA): Human–AI Collaboration: Empowerment, Agency, and Belonging"
+  organizer: "Center for Equitable AI & Machine Learning Systems (CEAMLS), Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.2904
+  lng: -76.6122
+  type: poster
+  award: nsea-2026-poster
+  areas: [environmental-health, machine-learning]
+
+- id: icm-2026
+  date: "2026-07"
+  title: ""
+  event: "International Congress of Mathematicians (ICM 2026)"
+  organizer: "International Mathematical Union; AMS travel grant"
+  city: "Philadelphia, Pennsylvania"
+  country: "USA"
+  lat: 39.9551
+  lng: -75.1603
+  type: attendance
+
+- id: caarms-2026
+  date: "2026-06"
+  title: "Bridging Equilibrium Theory and Machine Learning: An Adaptive Inertial Framework for Breast Cancer Prediction"
+  event: "Conference for African-American Researchers in the Mathematical Sciences (CAARMS 2026)"
+  organizer: "CAARMS; hosted at Princeton University"
+  city: "Princeton, New Jersey"
+  country: "USA"
+  lat: 40.3431
+  lng: -74.6551
+  type: poster
+  award: caarms-2026-poster
+  areas: [disease-prediction, inertial-algorithms]
+
+- id: icm-satellite-2026
+  date: "2026-06-02"
+  title: "Self-Adaptive Inertial Algorithms for Equilibrium Problems with Applications to Heart Disease Classification"
+  event: "International Congress of Mathematicians Satellite Conference (ICM@ICM 2026)"
+  organizer: "Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: oral
+  areas: [disease-prediction, inertial-algorithms]
+
+- id: icerm-2026-asynchronous
+  date: "2026-05"
+  title: ""
+  event: "ICERM Workshop: Asynchronous Methods for Numerical Linear Algebra"
+  organizer: "Institute for Computational and Experimental Research in Mathematics (ICERM), Brown University"
+  city: "Providence, Rhode Island"
+  country: "USA"
+  lat: 41.8240
+  lng: -71.4128
+  type: workshop
+
+- id: icerm-2026-waves
+  date: "2026-04"
+  title: ""
+  event: "ICERM Workshop: Nonlinear Waves: From Theoretical and Computational Advances to Experimental Observations"
+  organizer: "ICERM, Brown University"
+  city: "Providence, Rhode Island"
+  country: "USA"
+  lat: 41.8240
+  lng: -71.4128
+  type: workshop
+
+- id: icerm-2026-extreme
+  date: "2026-09"
+  title: ""
+  event: "ICERM Hot Topics Workshop: Extreme and Rare Events: Modeling, Algorithms, and Applications"
+  organizer: "ICERM, Brown University"
+  city: "Providence, Rhode Island"
+  country: "USA"
+  lat: 41.8240
+  lng: -71.4128
+  type: workshop
+
+- id: icerm-2026-ai-coding
+  date: "2026-12"
+  title: ""
+  event: "ICERM Hot Topics Workshop: AI-Assisted Coding for Mathematical Exploration"
+  organizer: "ICERM, Brown University"
+  city: "Providence, Rhode Island"
+  country: "USA"
+  lat: 41.8240
+  lng: -71.4128
+  type: workshop
+
+- id: sirw-2026-3mt
+  date: "2026-04"
+  title: "Accelerating Kidney Disease Prediction Through Self-Adaptive Inertial Methods for Split Equilibrium Problems"
+  event: "Three Minute Thesis, Spring into Research Week"
+  organizer: "Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: three-minute-thesis
+  areas: [disease-prediction]
+
+- id: nysrgmc-2026
+  date: "2026-03"
+  title: "A Self-Adaptive Inertial Mann-Type Algorithm for Complex Optimization Problems with Applications to Image Reconstruction"
+  event: "51st Annual New York State Regional Graduate Mathematics Conference"
+  organizer: "Syracuse University"
+  city: "Syracuse, New York"
+  country: "USA"
+  lat: 43.0392
+  lng: -76.1351
+  type: oral
+  areas: [image-reconstruction, inertial-algorithms]
+
+- id: diods-2026
+  date: "2026-02"
+  title: "A Machine Learning Driven Approach to Kidney Disease Prediction Using Inertial Equilibrium Algorithms"
+  event: "Driving the Impact of Data Science (DIoDS) Conference: From Data to Doing"
+  organizer: "Harvey Mudd College"
+  city: "Claremont, California"
+  country: "USA"
+  lat: 34.1061
+  lng: -117.7092
+  type: poster
+  areas: [disease-prediction, machine-learning]
+
+- id: jmm-2026
+  date: "2026-01-03"
+  title: "A Novel Self-Adaptive Inertial Scheme for Complex Optimization Problems with Applications to Image Processing"
+  event: "Joint Mathematics Meetings (JMM 2026), AMS Session"
+  organizer: "American Mathematical Society"
+  city: "Washington, DC"
+  country: "USA"
+  lat: 38.9047
+  lng: -77.0230
+  type: oral
+  areas: [image-reconstruction, inertial-algorithms]
+
+- id: sgs-2025
+  date: "2025-10"
+  title: "An Enhanced Inertial Self-Adaptive Scheme for Complex Optimization with Applications to Image Reconstruction"
+  event: "SGS Graduate Student Research Presentation Symposium"
+  organizer: "School of Graduate Studies, Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: oral
+  areas: [image-reconstruction]
+
+- id: sirw-2025-poster
+  date: "2025-04"
+  title: "Adaptive Inertial Algorithms for Equilibrium Problems: A Machine Learning Approach to Heart Disease Prediction"
+  event: "Spring into Research Week IV"
+  organizer: "Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: poster
+  award: sirw-2025-poster
+  areas: [disease-prediction]
+
+- id: sirw-2025-3mt
+  date: "2025-04"
+  title: "Adaptive Inertial Algorithms for Equilibrium Problems: A Machine Learning Approach to Heart Disease Prediction"
+  event: "Three Minute Thesis, Spring into Research Week IV"
+  organizer: "Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: three-minute-thesis
+  areas: [disease-prediction]
+
+- id: ipc-2025
+  date: "2025-04-12"
+  title: "Efficient Inertial Algorithms for Solving Equilibrium Problems with Applications to Heart Disease Prediction"
+  event: "Infinite Possibilities Conference (IPC)"
+  organizer: "Institute for Mathematical and Statistical Innovation (IMSI), University of Chicago"
+  city: "Chicago, Illinois"
+  country: "USA"
+  lat: 41.7886
+  lng: -87.5987
+  type: oral
+  areas: [disease-prediction]
+
+- id: mathfest-2024
+  date: "2024-09-14"
+  title: "A Novel Approach for Solving Image Reconstruction Problem"
+  with: "Odirachukwunma Ugwu"
+  event: "NAM Undergraduate MATHFest (Conference for Graduate Students in Mathematics)"
+  organizer: "National Association of Mathematicians; hosted by Prairie View A&M University"
+  city: "Houston, Texas"
+  country: "USA"
+  lat: 29.7604
+  lng: -95.3698
+  type: oral
+  award: mathfest-2024-oral
+  areas: [image-reconstruction]
+
+- id: caarms-2024
+  date: "2024-06"
+  title: "An Efficient Fixed-Point Algorithm with Inertial Step for Solving Variational Inclusion Problems with Applications"
+  event: "Conference for African-American Researchers in the Mathematical Sciences (CAARMS 2024)"
+  organizer: "CAARMS; hosted at Tufts University"
+  city: "Medford, Massachusetts"
+  country: "USA"
+  lat: 42.4075
+  lng: -71.1190
+  type: poster
+  award: caarms-2024-poster
+  areas: [fixed-point, variational-inequalities]
+
+- id: la24
+  date: "2024-05-15"
+  title: "A New Self-Adaptive Inertial Algorithm for Solving Variational Inclusion Problems with Applications"
+  event: "SIAM Conference on Applied Linear Algebra (LA24)"
+  organizer: "SIAM"
+  city: "Paris"
+  country: "France"
+  lat: 48.8566
+  lng: 2.3522
+  type: oral
+  areas: [variational-inequalities, inertial-algorithms]
+
+- id: icerm-2024-nonlocality
+  date: "2024-04"
+  title: ""
+  event: "ICERM Workshop: Nonlocality: Challenges in Modeling and Simulation"
+  organizer: "ICERM, Brown University"
+  city: "Providence, Rhode Island"
+  country: "USA"
+  lat: 41.8240
+  lng: -71.4128
+  type: workshop
+
+- id: pp24
+  date: "2024-03-05"
+  title: "A Mann-Type Iterative Scheme for Solving Variational Inclusion Problems with Applications"
+  event: "SIAM Conference on Parallel Processing for Scientific Computing (PP24)"
+  organizer: "SIAM"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.2858
+  lng: -76.6131
+  type: oral
+  areas: [variational-inequalities, fixed-point]
+
+- id: techfest-2023
+  date: "2023-11"
+  title: "Efficient Iterative Scheme for Solving Variational Inclusion Problems with Applications"
+  event: "Morgan Techfest 2023 Research Symposium"
+  organizer: "Department of Computer Science, Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: presentation
+  areas: [variational-inequalities]
+
+- id: morgan-25th-2023
+  date: "2023-11"
+  title: "Efficient Iterative Scheme for Solving Variational Inclusion Problems with Applications"
+  event: "Graduate and Undergraduate Student Research Symposium (25th Anniversary Celebration)"
+  organizer: "College of Liberal Arts and School of Computer, Mathematical and Natural Sciences, Morgan State University"
+  city: "Baltimore, Maryland"
+  country: "USA"
+  lat: 39.3438
+  lng: -76.5840
+  type: presentation
+  areas: [variational-inequalities]
+
+- id: awm-symposium-2023
+  date: "2023-10"
+  title: "Efficient Iterative Scheme for Solving Variational Inclusion Problems with Applications"
+  event: "AWM Research Symposium"
+  organizer: "Clark Atlanta University, with the Atlanta University Center Data Science Initiative"
+  city: "Atlanta, Georgia"
+  country: "USA"
+  lat: 33.7537
+  lng: -84.4106
+  type: poster
+  areas: [variational-inequalities]
+
+- id: clarkson-line-search
+  date: "2023-03"
+  title: "Line Search Technique"
+  event: "Introduction to Applied Optimization"
+  organizer: "Department of Mathematics, Clarkson University"
+  city: "Potsdam, New York"
+  country: "USA"
+  lat: 44.6650
+  lng: -74.9980
+  type: seminar
+  date_note: "Spring 2023"
+
+- id: clarkson-level-sets
+  date: "2023-03"
+  title: "Level Sets for Interface Motion"
+  event: "Computational Mathematics Seminar"
+  organizer: "Department of Mathematics, Clarkson University"
+  city: "Potsdam, New York"
+  country: "USA"
+  lat: 44.6650
+  lng: -74.9980
+  type: seminar
+  date_note: "Spring 2023"
+
+- id: clarkson-fixed-point
+  date: "2022-10"
+  title: "Fixed Point Method of Solving Nonlinear Equations"
+  event: "Numerical Analysis"
+  organizer: "Department of Mathematics, Clarkson University"
+  city: "Potsdam, New York"
+  country: "USA"
+  lat: 44.6650
+  lng: -74.9980
+  type: seminar
+  date_note: "Fall 2022"
+
+- id: clarkson-eigenvectors
+  date: "2022-10"
+  title: "Eigenvectors and Upper-Triangular Matrices"
+  event: "Abstract Linear Algebra"
+  organizer: "Department of Mathematics, Clarkson University"
+  city: "Potsdam, New York"
+  country: "USA"
+  lat: 44.6650
+  lng: -74.9980
+  type: seminar
+  date_note: "Fall 2022"
+
+- id: clarkson-subgroups
+  date: "2022-10"
+  title: "On the Number of Subgroups of Groups of Small Orders"
+  event: "Applied Mathematics Seminar"
+  organizer: "Department of Mathematics, Clarkson University"
+  city: "Potsdam, New York"
+  country: "USA"
+  lat: 44.6650
+  lng: -74.9980
+  type: seminar
+  date_note: "Fall 2022"
+  areas: [computational-mathematics]
+
+- id: real-analysis-workshop-2021
+  date: "2021-01"
+  title: ""
+  event: "Workshop on Foundations of Postgraduate Courses in Real Analysis (virtual)"
+  organizer: ""
+  city: "Online"
+  country: "Nigeria"
+  type: workshop
+
+- id: proswan-2019
+  date: "2019-03"
+  title: ""
+  event: "21st Zonal Conference (PROSWAN 2019): “Problem Solving, the Way to Nation Building”"
+  organizer: ""
+  city: "Imo State"
+  country: "Nigeria"
+  lat: 5.4840
+  lng: 7.0351
+  type: attendance
+  award: proswan-2019

@@ -1,0 +1,33 @@
+# =====================================================================
+#  PROFESSIONAL SERVICE, LEADERSHIP & MEMBERSHIPS
+#  group: reviewing | judging | leadership | outreach | membership
+#  "why" explains the role's relevance (one or two sentences).
+# =====================================================================
+roles:
+  - { group: reviewing, title: "Peer Reviewer, Operations Research Forum", org: "Springer Nature", period: "2026 – present" }
+  - { group: reviewing, title: "Peer Reviewer, Positivity", org: "Springer Nature", period: "2026 – present" }
+  - { group: reviewing, title: "Peer Reviewer, Numerical Algorithms", org: "Springer Nature", period: "2026 – present" }
+  - { group: reviewing, title: "Peer Reviewer, Journal of Inequalities and Applications", org: "Springer Nature", period: "2026 – present" }
+  - { group: reviewing, title: "Reviewer, Journal of Emerging Investigators", org: "JEI (research by pre-college students)", period: "2024 – 2025" }
+  - { group: judging, title: "Judge, Science-Mathematics-Engineering Research Fair", org: "Morgan State University", period: "March 2024" }
+  - { group: judging, title: "Judge, Maryland Science Olympiad", org: "Morgan State University", period: "March 2024" }
+  - { group: judging, title: "Judge, Maryland Science Olympiad tournament", org: "Johns Hopkins University", period: "April 2024" }
+  - { group: leadership, title: "Treasurer, American Statistical Association Student Chapter", org: "Morgan State University", period: "2023 – present" }
+  - { group: leadership, title: "President, Association for Women in Mathematics Student Chapter", org: "Clarkson University", period: "2023" }
+  - { group: leadership, title: "Vice President, National Association of Mathematical Science Students of Nigeria (NAMSSN)", org: "University of Nigeria, Nsukka chapter", period: "2018 – 2019" }
+
+why:
+  reviewing: "Reviewing for journals in optimization, inequalities, and numerical algorithms keeps me close to the current literature and sharpens my own standards for rigor and clarity."
+  judging: "Judging science fairs and olympiads is a way to encourage young people at the moment their curiosity about science and mathematics is taking shape."
+  leadership: "Student leadership has taught me to build communities in which people from different backgrounds can thrive in the mathematical sciences."
+why_review: approved   # approved for now; edit the "why" sentences any time
+
+memberships:
+  - { name: "Sigma Xi, The Scientific Research Honor Society", level: "Full Member", since: "2026" }
+  - { name: "American Mathematical Society (AMS)", since: "2026" }
+  - { name: "Mathematical Association of America (MAA)", since: "2026" }
+  - { name: "American Statistical Association (ASA)", since: "2026" }
+  - { name: "Canadian Mathematical Society (CMS)", since: "2026" }
+  - { name: "National Association of Mathematicians (NAM)", since: "2024" }
+  - { name: "Society for Industrial and Applied Mathematics (SIAM)", since: "2023" }
+  - { name: "Association for Women in Mathematics (AWM)", since: "2023" }

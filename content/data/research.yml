@@ -1,0 +1,247 @@
+# =====================================================================
+#  RESEARCH AREAS  (cards on the Research page)
+#  Each card has an "Explain it three ways" toggle:
+#     general    – for anyone
+#     student    – for a student with calculus / linear algebra
+#     specialist – for researchers (LaTeX math allowed between $...$)
+#  illustration: one of  contours | projection | spiral | fractional |
+#     cobweb | network | image | map | control | lattice | operator | pulse
+#  Publications link to cards through their "areas" list.
+# =====================================================================
+
+- id: nonlinear-optimization
+  title: "Nonlinear Optimization"
+  illustration: contours
+  short: "Finding the best possible decision when the relationships involved are curved, constrained, and high-dimensional."
+  explain:
+    general: >-
+      Many real problems ask for the best choice among countless
+      possibilities: the clearest image, the most accurate prediction, the
+      most efficient plan. Optimization is the mathematics of searching for
+      that best choice systematically, even when the landscape is curved
+      and full of constraints.
+    student: >-
+      We minimize a function $f(x)$ over a set $C$ of allowed points. When
+      $f$ is not linear, we cannot solve the problem in one step; instead we
+      build a sequence $x_0, x_1, x_2, \dots$ that moves "downhill" and
+      provably approaches a minimizer.
+    specialist: >-
+      Constrained problems $\min_{x\in C} f(x)$ with $C$ closed and convex
+      are characterized by the first-order condition
+      $\langle \nabla f(x^*), x - x^*\rangle \ge 0$ for all $x \in C$, which
+      places them inside the variational inequality framework. My focus is
+      on first-order splitting methods whose step sizes adapt without
+      knowledge of Lipschitz constants.
+
+- id: computational-mathematics
+  title: "Computational Mathematics"
+  illustration: lattice
+  short: "Turning mathematical theory into algorithms that run reliably on real computers."
+  explain:
+    general: >-
+      A proof tells us that a solution exists; computational mathematics
+      tells us how to actually find it with a computer, how fast, and how
+      accurately.
+    student: >-
+      We design algorithms, analyze their convergence and cost, and test
+      them numerically, comparing iteration counts, CPU time, and error
+      against existing methods.
+    specialist: >-
+      Emphasis on the interplay between convergence theory (weak/strong
+      convergence, rates) and practical performance: projection cost,
+      step-size selection, and robustness to problem conditioning.
+
+- id: variational-inequalities
+  title: "Variational Inequalities & Inclusions"
+  illustration: projection
+  short: "A unifying language for optimization, equilibrium, and game-theoretic problems."
+  explain:
+    general: >-
+      Many systems settle into a balance: traffic finds its routes, markets
+      find their prices, a classifier finds its decision boundary.
+      Variational inequalities are a single mathematical framework that
+      describes all of these balance points at once.
+    student: >-
+      Given a set $C$ and an operator $F$, we look for a point $x^*$ in $C$
+      such that $\langle F(x^*), x - x^* \rangle \ge 0$ for every $x$ in
+      $C$. When $F$ is the gradient of a function, this is exactly the
+      optimality condition of a constrained minimization problem.
+    specialist: >-
+      I study monotone and pseudomonotone variational inequalities, split
+      and bilevel formulations, and monotone inclusions
+      $0 \in A x + B x$, solved by extragradient, Tseng
+      forward-backward-forward, and single-projection schemes in Hilbert and
+      reflexive Banach spaces.
+  equation: '\text{find } x^* \in C:\quad \langle F(x^*),\, x - x^* \rangle \ge 0 \quad \forall x \in C'
+
+- id: fractional-systems
+  title: "Fractional Dynamical Systems"
+  illustration: fractional
+  short: "Dynamics with memory: systems whose future depends on their whole past, not just the present."
+  explain:
+    general: >-
+      Ordinary models assume that only the present state matters. Many
+      real processes, from materials to biology, carry memory of their
+      history. Fractional calculus gives us a precise way to model that
+      memory.
+    student: >-
+      A fractional derivative of order $\alpha \in (0,1)$ is a weighted
+      average of the whole history of a function. Solutions of fractional
+      differential equations often decay like Mittag-Leffler functions
+      instead of pure exponentials.
+    specialist: >-
+      I study nonlocal-in-time (Caputo) dynamical systems associated with
+      forward-backward-forward splitting for variational problems, their
+      convergence, and Mittag-Leffler stability, and how their
+      discretizations lead to new iterative algorithms.
+  equation: '{}^{C}\!D^{\alpha}_t\, x(t) = \frac{1}{\Gamma(1-\alpha)} \int_0^t \frac{\dot x(s)}{(t-s)^{\alpha}}\, ds'
+
+- id: fixed-point
+  title: "Fixed-Point Theory"
+  illustration: cobweb
+  short: "The mathematics of points that a process leaves unchanged, and of iterations that find them."
+  explain:
+    general: >-
+      Stir a cup of coffee and, under mild conditions, some point of the
+      liquid ends up where it began. Fixed-point theory studies such points,
+      and many algorithms work by repeating a simple step until nothing
+      changes any more.
+    student: >-
+      A fixed point of $T$ is a point with $T(x^*) = x^*$. Iterations such
+      as $x_{n+1} = (1-\alpha_n)x_n + \alpha_n T x_n$ (the Mann iteration)
+      converge to fixed points under suitable assumptions on $T$.
+    specialist: >-
+      Fixed points of nonexpansive and quasi-nonexpansive mappings combined
+      with split equality and variational inclusion problems; Mann-type and
+      Halpern-type schemes with inertial terms for strong convergence.
+  equation: 'x_{n+1} = (1-\alpha_n)\, x_n + \alpha_n\, T x_n'
+
+- id: inertial-algorithms
+  title: "Inertial & Self-Adaptive Algorithms"
+  illustration: spiral
+  short: "Iterative methods that use momentum and tune their own step sizes to converge faster."
+  explain:
+    general: >-
+      Rolling a heavy ball downhill gets you to the bottom faster than
+      taking cautious small steps. Inertial algorithms add this kind of
+      momentum, and self-adaptive rules let the algorithm choose its own
+      step size as it goes.
+    student: >-
+      Before each step we extrapolate, $w_n = x_n + \theta_n (x_n - x_{n-1})$,
+      and then apply the update at $w_n$. The step size $\lambda_n$ is
+      updated from quantities the algorithm has already computed, so no
+      Lipschitz constant is needed.
+    specialist: >-
+      Inertial extrapolation (from discretizations of the heavy-ball
+      ODE) combined with non-monotonic self-adaptive step sizes of the form
+      $\lambda_{n+1} = \min\{\mu \|w_n - y_n\| / \|F w_n - F y_n\|, \lambda_n + p_n\}$,
+      yielding line-search-free methods with strong convergence guarantees.
+  equation: 'w_n = x_n + \theta_n (x_n - x_{n-1}),\qquad x_{n+1} = \mathcal{A}_{\lambda_n}(w_n)'
+
+- id: machine-learning
+  title: "Machine Learning & AI"
+  illustration: network
+  short: "Using optimization theory to train classifiers that are more accurate and reliable."
+  explain:
+    general: >-
+      Training a machine learning model is an optimization problem. Better
+      optimization algorithms can mean models that learn faster and predict
+      more reliably.
+    student: >-
+      A classifier is trained by minimizing a loss over its parameters. We
+      reformulate parts of this training as equilibrium or variational
+      problems and solve them with our iterative algorithms.
+    specialist: >-
+      Equilibrium-problem and split-feasibility reformulations of learning
+      tasks (e.g. extreme-learning-machine style models), solved with
+      inertial self-adaptive schemes and benchmarked on standard
+      classification metrics.
+
+- id: image-reconstruction
+  title: "Image Reconstruction & Recovery"
+  illustration: image
+  short: "Recovering sharp images from blurred, noisy measurements."
+  explain:
+    general: >-
+      A blurry or noisy photograph still contains information about the
+      original scene. Image recovery uses mathematics to undo the damage as
+      faithfully as possible.
+    student: >-
+      We model the observed image as $b = Ax + \varepsilon$, where $A$
+      blurs and $\varepsilon$ is noise, and solve a regularized problem
+      such as $\min_x \tfrac12\|Ax-b\|^2 + \lambda\|x\|_1$ iteratively.
+    specialist: >-
+      Image deblurring cast as monotone inclusion / split equality
+      problems, solved with Mann-type and inertial forward-backward schemes;
+      quality assessed by signal-to-noise ratio and convergence speed.
+  equation: '\min_{x}\ \tfrac12\|Ax - b\|_2^2 + \lambda \|x\|_1'
+
+- id: healthcare-analytics
+  title: "Healthcare Data Analytics"
+  illustration: pulse
+  short: "Applying optimization-driven machine learning to clinical prediction problems."
+  explain:
+    general: >-
+      Early, accurate detection of disease can change lives. I apply
+      mathematically grounded algorithms to medical datasets to help
+      predict conditions such as heart disease and kidney disease.
+    student: >-
+      Clinical datasets are used to train classifiers whose training step is
+      solved by our iterative methods; performance is measured with
+      accuracy, precision, recall, and related metrics.
+    specialist: >-
+      Benchmarking inertial equilibrium-based learners on public datasets
+      for diabetes, chronic kidney disease, heart disease, and breast
+      cancer, with attention to reproducibility and fair comparison.
+
+- id: disease-prediction
+  title: "Disease Prediction"
+  illustration: network
+  short: "Predicting heart, kidney, and other diseases with optimization-enhanced classifiers."
+  explain:
+    general: >-
+      Can routine clinical measurements tell us who is at risk? Disease
+      prediction models try to answer that question, and the quality of the
+      underlying optimization matters.
+    student: >-
+      Each patient record is a feature vector; the model learns a mapping
+      to a diagnosis label by solving an optimization problem.
+    specialist: >-
+      Applications of split equilibrium and variational formulations to
+      binary classification of heart disease, chronic kidney disease, breast
+      cancer, and diabetes.
+
+- id: environmental-health
+  title: "Environmental Health Risk Assessment"
+  illustration: map
+  short: "Linking urban environmental data with respiratory health outcomes."
+  explain:
+    general: >-
+      Where we live affects how we breathe. This work uses environmental
+      and community data to understand respiratory health risks in
+      Baltimore.
+    student: >-
+      Environmental Justice Index indicators are combined with
+      optimization-driven machine learning models to predict respiratory
+      health risk at the community level.
+    specialist: >-
+      Optimization-enhanced learning on Environmental Justice Index data for
+      respiratory health risk prediction, with Baltimore as a case study.
+
+- id: optimal-control
+  title: "Optimal Control"
+  illustration: control
+  short: "Steering dynamical systems toward a goal at the lowest possible cost."
+  explain:
+    general: >-
+      How should we steer a system, whether a vehicle, an epidemic, or a
+      treatment plan, to reach a goal at minimal cost? Optimal control
+      answers this with mathematics.
+    student: >-
+      We choose a control $u(t)$ to minimize a cost functional subject to a
+      differential equation $\dot x = g(x,u)$. Discretized, this becomes a
+      large optimization or variational problem.
+    specialist: >-
+      Optimal control problems serve as test problems for variational
+      inequality solvers, e.g. numerical experiments for inertial Tseng-type
+      methods in reflexive Banach spaces.
