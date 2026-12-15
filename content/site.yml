@@ -11,8 +11,8 @@
 #            https://www.amaraeze.com            (custom domain)
 # Leave empty until you know it; canonical URLs and the sitemap are
 # generated once it is filled in.
-url: "https://beckyvicks2.github.io"
-
+url: "https://beckyvicks2.github.io/Amara-Website"
+google_site_verification: "cwRBXBH30Li5iqLj6MUsdwUpgp3_9-9yE8gPmA-EmEk"
 # Show items marked "review: pending" (drafts) on the public site?
 # Keep this false. Drafts are always visible in the local preview
 # (npm run dev) with a yellow "Draft" banner so you can review them.
