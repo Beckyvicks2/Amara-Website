@@ -107,6 +107,7 @@ export function layout(ctx, p) {
 <meta name="description" content="${escapeHtml(desc)}">
 ${url ? `<link rel="canonical" href="${url}">` : ''}
 <meta name="author" content="${escapeHtml(site.profile.name)}">
+${site.google_site_verification ? `<meta name="google-site-verification" content="${escapeHtml(site.google_site_verification)}">` : ''}
 ${dev ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:type" content="${p.ogType || 'website'}">
 <meta property="og:title" content="${escapeHtml(p.title || site.profile.name)}">
